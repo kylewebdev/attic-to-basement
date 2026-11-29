@@ -22,21 +22,8 @@ export function isSaleActive(sale: Sale): boolean {
 
 export const sales: Sale[] = [
     {
-        id: "sacramento-50-off-saturday-november-2026",
-        title: "50% off SATURDAY!!! POCKET FULL OF TREASURE!",
-        dates: "November 27–28th, 2026 | 9 AM – 2 PM",
-        startDate: "2026-11-27",
-        endDate: "2026-11-28",
-        area: "Sacramento, CA",
-        categories: ["Antiques", "Collectibles", "Vintage"],
-        externalUrlNet:
-            "https://www.estatesales.net/CA/Sacramento/95831/5168520",
-        externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/sacramento/95831/50-off-saturday-pocket-full-2474897",
-    },
-    {
-        id: "sacramento-25-off-saturday-november-2026",
-        title: "25% OFF SATURDAY - A FLOCK OF FABULOUS FINDS!",
+        id: "sacramento-november-2026",
+        title: "50% OFF SUNDAY - A FLOCK OF FABULOUS FINDS - SEE DESCRIPTION FOR GATE CODE.",
         dates: "November 27–29th, 2026 | 9 AM – 2 PM",
         startDate: "2026-11-27",
         endDate: "2026-11-29",
@@ -45,7 +32,7 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Sacramento/95823/5169486",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/sacramento/95823/25-off-saturday-a-flock-2475040",
+            "https://estatesales.org/estate-sales/ca/sacramento/95823/50-off-sunday-a-flock-2475040",
     },
     {
         id: "lincoln-november-2026",
@@ -59,5 +46,16 @@ export const sales: Sale[] = [
             "https://www.estatesales.net/CA/Lincoln/95648/5173074",
         externalUrlOrg:
             "https://estatesales.org/estate-sales/ca/lincoln/95648/little-luxurious-lincoln-sale-2475516",
+    },
+    {
+        id: "roseville-december-2026",
+        title: "DECOR & SO MUCH MORE",
+        dates: "December 5–6th, 2026 | 9 AM – 2 PM",
+        startDate: "2026-12-05",
+        endDate: "2026-12-06",
+        area: "Roseville, CA",
+        categories: ["Furniture", "Collectibles", "Glassware", "Home Decor"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Roseville/95747/5174763",
     },
 ];
