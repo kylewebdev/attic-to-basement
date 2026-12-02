@@ -22,32 +22,6 @@ export function isSaleActive(sale: Sale): boolean {
 
 export const sales: Sale[] = [
     {
-        id: "lincoln-november-2026",
-        title: "50% off MOST ITEMS TUESDAY! LITTLE LUXURIOUS LINCOLN SALE!",
-        dates: "November 30 – December 1st, 2026 | 9 AM – 2 PM",
-        startDate: "2026-11-30",
-        endDate: "2026-12-01",
-        area: "Lincoln, CA",
-        categories: ["Antiques", "Collectibles", "Vintage"],
-        externalUrlNet:
-            "https://www.estatesales.net/CA/Lincoln/95648/5173074",
-        externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/lincoln/95648/50-off-most-items-tuesday-2475516",
-    },
-    {
-        id: "loomis-december-2026",
-        title: "LOTS TO LOVE IN LOOMIS!",
-        dates: "December 3–5th, 2026 | 9 AM – 3 PM",
-        startDate: "2026-12-03",
-        endDate: "2026-12-05",
-        area: "Loomis, CA",
-        categories: ["Cars", "Mid-Century Furniture", "Fashion", "Antiques", "Collectibles"],
-        externalUrlNet:
-            "https://www.estatesales.net/CA/Loomis/95650/5176353",
-        externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/loomis/95650/lots-to-love-in-loomis-2475984",
-    },
-    {
         id: "sloughhouse-december-2026",
         title: "FULL HOUSE IN RANCHO MURIETA!",
         dates: "December 4–5th, 2026 | 9 AM – 3 PM",
@@ -74,6 +48,19 @@ export const sales: Sale[] = [
             "https://estatesales.org/estate-sales/ca/sacramento/95826/charming-rosemont-estate-sale-2475945",
     },
     {
+        id: "loomis-december-2026",
+        title: "LOTS TO LOVE IN LOOMIS! DELAYED BY ONE DAY DUE TO RAIN.",
+        dates: "December 4–6th, 2026 | 9 AM – 3 PM",
+        startDate: "2026-12-04",
+        endDate: "2026-12-06",
+        area: "Loomis, CA",
+        categories: ["Cars", "Mid-Century Furniture", "Fashion", "Antiques", "Collectibles"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Loomis/95650/5176353",
+        externalUrlOrg:
+            "https://estatesales.org/estate-sales/ca/loomis/95650/lots-to-love-in-loomis-2475984",
+    },
+    {
         id: "roseville-december-2026",
         title: "DECOR & SO MUCH MORE",
         dates: "December 5–6th, 2026 | 9 AM – 2 PM",
@@ -83,5 +70,16 @@ export const sales: Sale[] = [
         categories: ["Furniture", "Collectibles", "Glassware", "Home Decor"],
         externalUrlNet:
             "https://www.estatesales.net/CA/Roseville/95747/5174763",
+    },
+    {
+        id: "elk-grove-december-2026",
+        title: "OLD SOULS & TIMELESS TREASURES IN ELK GROVE",
+        dates: "December 10–12th, 2026 | 9 AM – 2 PM",
+        startDate: "2026-12-10",
+        endDate: "2026-12-12",
+        area: "Elk Grove, CA",
+        categories: ["Mid-Century Furniture", "Collectibles", "Vintage", "Art", "Glassware"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Elk-Grove/95624/5179455",
     },
 ];
