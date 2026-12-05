@@ -23,7 +23,7 @@ export function isSaleActive(sale: Sale): boolean {
 export const sales: Sale[] = [
     {
         id: "sloughhouse-december-2026",
-        title: "FULL HOUSE IN RANCHO MURIETA!",
+        title: "50% off SATURDAY! FULL HOUSE IN RANCHO MURIETA!",
         dates: "December 4–5th, 2026 | 9 AM – 3 PM",
         startDate: "2026-12-04",
         endDate: "2026-12-05",
@@ -31,8 +31,6 @@ export const sales: Sale[] = [
         categories: ["Antiques", "Collectibles", "Vintage"],
         externalUrlNet:
             "https://www.estatesales.net/CA/Sloughhouse/95683/5176260",
-        externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/rancho-murieta/95683/full-house-in-rancho-murieta-2475976",
     },
     {
         id: "sacramento-december-2026",
@@ -49,7 +47,7 @@ export const sales: Sale[] = [
     },
     {
         id: "loomis-december-2026",
-        title: "LOTS TO LOVE IN LOOMIS! DELAYED BY ONE DAY DUE TO RAIN.",
+        title: "25% OFF SATURDAY - LOTS TO LOVE IN LOOMIS!",
         dates: "December 4–6th, 2026 | 9 AM – 3 PM",
         startDate: "2026-12-04",
         endDate: "2026-12-06",
@@ -58,7 +56,7 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Loomis/95650/5176353",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/loomis/95650/lots-to-love-in-loomis-2475984",
+            "https://estatesales.org/estate-sales/ca/loomis/95650/25-off-saturday-lots-to-2475984",
     },
     {
         id: "roseville-december-2026",
