@@ -46,7 +46,7 @@ export const sales: Sale[] = [
             "https://estatesales.org/estate-sales/ca/loomis/95650/50-off-sunday-lots-to-2475984",
     },
     {
-        id: "roseville-december-2026",
+        id: "roseville-decor-so-much-december-2026",
         title: "DECOR & SO MUCH MORE",
         dates: "December 5–6th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-05",
@@ -66,5 +66,18 @@ export const sales: Sale[] = [
         categories: ["Mid-Century Furniture", "Collectibles", "Vintage", "Art", "Glassware"],
         externalUrlNet:
             "https://www.estatesales.net/CA/Elk-Grove/95624/5179455",
+    },
+    {
+        id: "roseville-well-kept-finds-december-2026",
+        title: "ROSEVILLE WELL KEPT FINDS",
+        dates: "December 12–13th, 2026 | 9 AM – 3 PM",
+        startDate: "2026-12-12",
+        endDate: "2026-12-13",
+        area: "Roseville, CA",
+        categories: ["Antiques", "Collectibles", "Vintage"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Roseville/95747/5183577",
+        externalUrlOrg:
+            "https://estatesales.org/estate-sales/ca/roseville/95747/roseville-well-kept-finds-2477035",
     },
 ];
