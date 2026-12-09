@@ -39,7 +39,7 @@ export const sales: Sale[] = [
         startDate: "2026-12-10",
         endDate: "2026-12-12",
         area: "Sacramento, CA",
-        categories: ["Antiques", "Collectibles", "Vintage"],
+        categories: ["Cars", "Mid-Century Furniture", "Fashion", "Collectibles", "Vintage"],
         externalUrlNet:
             "https://www.estatesales.net/CA/Sacramento/95821/5184405",
         externalUrlOrg:
