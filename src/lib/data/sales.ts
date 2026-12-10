@@ -46,7 +46,7 @@ export const sales: Sale[] = [
             "https://estatesales.org/estate-sales/ca/sacramento/95821/the-odds-and-ends-olympics-2477176",
     },
     {
-        id: "roseville-december-2026",
+        id: "roseville-well-kept-finds-december-2026",
         title: "ROSEVILLE WELL KEPT FINDS",
         dates: "December 12–13th, 2026 | 9 AM – 3 PM",
         startDate: "2026-12-12",
@@ -57,5 +57,18 @@ export const sales: Sale[] = [
             "https://www.estatesales.net/CA/Roseville/95747/5183577",
         externalUrlOrg:
             "https://estatesales.org/estate-sales/ca/roseville/95747/roseville-well-kept-finds-2477035",
+    },
+    {
+        id: "roseville-rockin-around-crystal-december-2026",
+        title: "ROCKIN’ AROUND THE CRYSTAL TREE!",
+        dates: "December 18–20th, 2026 | 9 AM – 2 PM",
+        startDate: "2026-12-18",
+        endDate: "2026-12-20",
+        area: "Roseville, CA",
+        categories: ["Glassware", "Antiques", "Collectibles"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Roseville/95661/5188371",
+        externalUrlOrg:
+            "https://estatesales.org/estate-sales/ca/roseville/95661/rockin-around-the-crystal-tree-2477702",
     },
 ];
