@@ -23,7 +23,7 @@ export function isSaleActive(sale: Sale): boolean {
 export const sales: Sale[] = [
     {
         id: "elk-grove-december-2026",
-        title: "OLD SOULS & TIMELESS TREASURES IN ELK GROVE",
+        title: "25% OFF FRIDAY - OLD SOULS & TIMELESS TREASURES IN ELK GROVE",
         dates: "December 10–12th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-10",
         endDate: "2026-12-12",
@@ -34,7 +34,7 @@ export const sales: Sale[] = [
     },
     {
         id: "sacramento-december-2026",
-        title: "THE ODDS AND ENDS OLYMPICS!",
+        title: "25% OFF FRIDAY - THE ODDS AND ENDS OLYMPICS!",
         dates: "December 10–12th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-10",
         endDate: "2026-12-12",
@@ -43,7 +43,7 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Sacramento/95821/5184405",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/sacramento/95821/the-odds-and-ends-olympics-2477176",
+            "https://estatesales.org/estate-sales/ca/sacramento/95821/25-off-friday-the-odds-2477176",
     },
     {
         id: "roseville-well-kept-finds-december-2026",
