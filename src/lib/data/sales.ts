@@ -22,32 +22,6 @@ export function isSaleActive(sale: Sale): boolean {
 
 export const sales: Sale[] = [
     {
-        id: "elk-grove-december-2026",
-        title: "50% OFF SATURDAY - OLD SOULS & TIMELESS TREASURES IN ELK GROVE",
-        dates: "December 10–12th, 2026 | 9 AM – 2 PM",
-        startDate: "2026-12-10",
-        endDate: "2026-12-12",
-        area: "Elk Grove, CA",
-        categories: ["Mid-Century Furniture", "Collectibles", "Vintage", "Art", "Glassware"],
-        externalUrlNet:
-            "https://www.estatesales.net/CA/Elk-Grove/95624/5179455",
-        externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/elk-grove/95624/50-off-saturday-old-souls-2476371",
-    },
-    {
-        id: "sacramento-december-2026",
-        title: "50% OFF SATURDAY - THE ODDS AND ENDS OLYMPICS!",
-        dates: "December 10–12th, 2026 | 9 AM – 2 PM",
-        startDate: "2026-12-10",
-        endDate: "2026-12-12",
-        area: "Sacramento, CA",
-        categories: ["Cars", "Mid-Century Furniture", "Fashion", "Collectibles", "Vintage"],
-        externalUrlNet:
-            "https://www.estatesales.net/CA/Sacramento/95821/5184405",
-        externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/sacramento/95821/50-off-saturday-the-odds-2477176",
-    },
-    {
         id: "roseville-well-kept-finds-december-2026",
         title: "ROSEVILLE WELL KEPT FINDS",
         dates: "December 12–13th, 2026 | 9 AM – 3 PM",
