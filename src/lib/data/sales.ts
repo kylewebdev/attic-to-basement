@@ -47,4 +47,17 @@ export const sales: Sale[] = [
         externalUrlOrg:
             "https://estatesales.org/estate-sales/ca/elk-grove/95758/the-motherlode-of-miscellaneous-2478243",
     },
+    {
+        id: "folsom-december-2026",
+        title: "A LITTLE BIT OF YESTERDAY",
+        dates: "December 19–20th, 2026 | 9 AM – 2 PM",
+        startDate: "2026-12-19",
+        endDate: "2026-12-20",
+        area: "Folsom, CA",
+        categories: ["Collectibles", "Vintage", "Art", "Books", "Glassware"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Folsom/95630/5192208",
+        externalUrlOrg:
+            "https://estatesales.org/estate-sales/ca/folsom-/95630/a-little-bit-of-yesterday-2478331",
+    },
 ];
