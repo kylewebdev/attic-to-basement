@@ -36,7 +36,7 @@ export const sales: Sale[] = [
     },
     {
         id: "elk-grove-december-2026",
-        title: "THE MOTHERLODE OF MISCELLANEOUS.",
+        title: "25% OFF SATURDAY- THE MOTHERLODE OF MISCELLANEOUS.",
         dates: "December 18–20th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-18",
         endDate: "2026-12-20",
@@ -45,7 +45,7 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Elk-Grove/95758/5191506",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/elk-grove/95758/the-motherlode-of-miscellaneous-2478243",
+            "https://estatesales.org/estate-sales/ca/elk-grove/95758/25-off-saturday-the-motherlode-2478243",
     },
     {
         id: "folsom-december-2026",
