@@ -23,7 +23,7 @@ export function isSaleActive(sale: Sale): boolean {
 export const sales: Sale[] = [
     {
         id: "roseville-december-2026",
-        title: "ROCKIN’ AROUND THE CRYSTAL TREE!",
+        title: "25% off SATURDAY!! ROCKIN’ AROUND THE CRYSTAL TREE!",
         dates: "December 18–20th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-18",
         endDate: "2026-12-20",
@@ -32,7 +32,7 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Roseville/95661/5188371",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/roseville/95661/rockin-around-the-crystal-tree-2477702",
+            "https://estatesales.org/estate-sales/ca/roseville/95661/25-off-saturday-rockin-around-2477702",
     },
     {
         id: "elk-grove-december-2026",
