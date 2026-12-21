@@ -23,8 +23,7 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({ error: "Invalid form submission." }, { status: 400 });
     }
 
-    // Give spambots a normal-looking response without notifying staff or
-    // creating a Basecamp card.
+    // Give spambots a normal-looking response without notifying staff.
     if (isHoneypotFilled(data)) {
         return NextResponse.json({ accepted: true });
     }
@@ -35,10 +34,8 @@ export async function POST(request: NextRequest) {
     }
 
     const formspreeId = configured("NEXT_PUBLIC_FORMSPREE_ID");
-    const intakeUrl = configured("ABEL_LOG_INTAKE_URL");
-    const intakeToken = configured("ABEL_LOG_INTAKE_TOKEN");
-    if (!formspreeId || !intakeUrl || !intakeToken) {
-        console.error("Consultation intake is missing required server configuration");
+    if (!formspreeId) {
+        console.error("NEXT_PUBLIC_FORMSPREE_ID is not configured");
         return NextResponse.json(
             { error: "Consultation submissions are temporarily unavailable." },
             { status: 503 },
@@ -59,47 +56,6 @@ export async function POST(request: NextRequest) {
             });
             return NextResponse.json(
                 { error: "Could not send the consultation request." },
-                { status: 502 },
-            );
-        }
-
-        const intakeResponse = await fetch(intakeUrl, {
-            method: "POST",
-            headers: {
-                Accept: "application/json",
-                Authorization: `Bearer ${intakeToken}`,
-                "Content-Type": "application/json",
-            },
-            body: JSON.stringify({
-                submissionId: parsed.lead.submissionId,
-                name: parsed.lead.name,
-                phone: parsed.lead.phone,
-                email: parsed.lead.email,
-                propertyAddress: parsed.lead.propertyAddress,
-                city: parsed.lead.cityZip,
-                situation: parsed.lead.situation,
-                contactMethod: parsed.lead.preferredContact,
-                description: parsed.lead.details,
-            }),
-            cache: "no-store",
-            signal: AbortSignal.timeout(15_000),
-        });
-        const intakeResult = (await intakeResponse.json().catch(() => null)) as {
-            accepted?: unknown;
-            cardId?: unknown;
-        } | null;
-        if (
-            !intakeResponse.ok ||
-            intakeResult?.accepted !== true ||
-            (typeof intakeResult.cardId !== "string" &&
-                typeof intakeResult.cardId !== "number")
-        ) {
-            console.error("Abel Log consultation intake failed", {
-                status: intakeResponse.status,
-                submissionId: parsed.lead.submissionId,
-            });
-            return NextResponse.json(
-                { error: "Could not finish the consultation request." },
                 { status: 502 },
             );
         }
