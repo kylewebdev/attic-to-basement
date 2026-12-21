@@ -7,6 +7,9 @@ import {
 } from "@/lib/schema";
 import { sales, isSaleActive } from "@/lib/data/sales";
 
+// Rebuild hourly so ended sales leave the static HTML and Event schema on time.
+export const revalidate = 3600;
+
 export const metadata = getPageMetadata("estateSales");
 
 export default function EstateSalesLayout({

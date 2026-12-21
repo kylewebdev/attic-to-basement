@@ -13,11 +13,19 @@ export interface Sale {
     imageAlt?: string;
 }
 
-/** Returns true if the sale should still be displayed. Hides sales after 5 PM on their end date. */
+const pacificTime = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "America/Los_Angeles",
+    dateStyle: "short",
+    timeStyle: "short",
+});
+
+/**
+ * Returns true if the sale should still be displayed. Hides sales after 5 PM
+ * Pacific on their end date, whatever time zone the server or visitor is in.
+ */
 export function isSaleActive(sale: Sale): boolean {
-    const [year, month, day] = sale.endDate.split("-").map(Number);
-    const cutoff = new Date(year, month - 1, day, 17, 0, 0); // 5 PM on end date
-    return new Date() < cutoff;
+    // sv-SE formats as "YYYY-MM-DD HH:mm", so string comparison is chronological.
+    return pacificTime.format(new Date()) < `${sale.endDate} 17:00`;
 }
 
 export const sales: Sale[] = [

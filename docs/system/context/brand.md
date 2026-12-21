@@ -2,7 +2,7 @@
 
 ## 1. Brand Overview
 
-**Company Name:** Attic to Basement Estate Liquidators (ABE Liquidators)
+**Company Name:** Attic to Basement Estate Liquidators (short form: A2B Liquidators)
 **Owner:** Cortnee Beggs
 **Location:** Sacramento, CA 95821
 **Service Area:** Northern California, including the Bay Area, Greater Sacramento, Placer County, El Dorado County, and Sierra foothill communities (Auburn, Placerville, and surrounding areas)
@@ -175,7 +175,7 @@ All messaging should reflect the full scope of what ABE offers:
 
 ### Logo Usage
 - The name "Attic to Basement" is the brand's most distinctive verbal asset; the logo should make this prominent
-- "ABE Liquidators" works as a shorthand but should always be clearly tied to the full name
+- "A2B Liquidators" (letter A, number 2, letter B) is the short form as of December 2026, replacing "ABE Liquidators". It works as a shorthand but should always be clearly tied to the full name
 - Ensure legibility at small sizes (social media avatars, mobile headers)
 
 ---

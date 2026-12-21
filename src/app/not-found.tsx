@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Button from "@/components/ui/Button";
 
 export const metadata: Metadata = {
-    title: "Page Not Found | ABE Liquidators",
+    title: "Page Not Found | A2B Liquidators",
 };
 
 export default function NotFound() {

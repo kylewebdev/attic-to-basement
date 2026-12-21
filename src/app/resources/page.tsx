@@ -1,4 +1,3 @@
-import { getPublishedResourcePosts } from "@/lib/mdx";
 import {
     partners,
     externalResources,
@@ -8,8 +7,6 @@ import {
 import ResourcesPageClient from "./ResourcesPageClient";
 
 export default function ResourcesPage() {
-    const posts = getPublishedResourcePosts();
-
     const groupedPartners = categoryOrder
         .map((cat) => ({
             category: cat,
@@ -22,7 +19,6 @@ export default function ResourcesPage() {
         <ResourcesPageClient
             groupedPartners={groupedPartners}
             externalResources={externalResources}
-            posts={posts}
         />
     );
 }

@@ -29,7 +29,7 @@ const nunitoSans = Nunito_Sans({
 
 export const metadata: Metadata = {
     title: {
-        default: "ABE Liquidators | Estate Sales & Liquidation Services",
+        default: "A2B Liquidators | Estate Sales & Liquidation Services",
         template: "%s",
     },
     description:

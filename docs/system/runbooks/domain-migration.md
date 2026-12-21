@@ -58,6 +58,17 @@ Legacy `/estatesales` currently redirects to `/estate-sales` in Next.js. On old 
 
 No authenticated GSC baseline, indexing results, Change of Address status, or sitemap submission was available during this audit.
 
+### Search Console status: December 21, 2026
+
+- Change of Address to `attictobasement.com` is active for both `abeliquidators.com` (started October 28, 2026) and `www.abeliquidators.com`.
+- `https://attictobasement.com/sitemap.xml`: submitted October 28, last read December 18, status Success, 36 discovered pages.
+- New property (report updated December 17): 17 indexed, 27 not indexed. Old property: 2 indexed, 20 not indexed.
+- "Discovered - currently not indexed" (19): the three noindex resource articles, plus the estate-sales and appraisals pages for Sacramento, West Sacramento, Roseville, Rocklin, Lincoln, Elk Grove, Placerville, and Rancho Cordova. All 16 service pages return 200, are indexable, and have correct canonicals.
+- Likely contributing cause: city/service pages link only to their sibling service, and no main page links to them. URL Inspection shows no referring page.
+- Indexing requested December 21 for the eight estate-sales pages above. The eight appraisals pages were not requested. A request does not guarantee indexing.
+- Follow-up merged to `main` December 21: the noindex articles are removed, the sitemap drops to 33 URLs, and the main service pages link to every city page.
+- Not yet recorded: old/new clicks and impressions comparison, and Google's selected canonicals for the core pages.
+
 ## Cortnee: profiles and priority URLs
 
 Suggested initial service URLs to confirm: `/estate-sales`, `/estate-liquidation`, `/appraisals`, and the priority city/service pages. These are audit samples, not confirmed business priorities.

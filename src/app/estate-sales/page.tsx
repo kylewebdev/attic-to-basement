@@ -4,6 +4,7 @@ import { useState, useCallback } from "react";
 import Link from "next/link";
 import { capture } from "@/lib/analytics";
 import Hero from "@/components/sections/Hero";
+import CityLinks from "@/components/sections/CityLinks";
 import SectionHeading from "@/components/ui/SectionHeading";
 import SaleCard from "@/components/ui/SaleCard";
 import Button from "@/components/ui/Button";
@@ -228,6 +229,12 @@ export default function EstateSalesPage() {
                     </p>
                 </div>
             </section>
+
+            <CityLinks
+                title="Estate Sales by City"
+                serviceSlug="estate-sales"
+                linkLabel="Estate sales"
+            />
         </div>
     );
 }

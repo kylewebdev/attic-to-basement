@@ -4,6 +4,7 @@ import Link from "next/link";
 import { capture } from "@/lib/analytics";
 import Hero from "@/components/sections/Hero";
 import ConsultationCTA from "@/components/sections/ConsultationCTA";
+import CityLinks from "@/components/sections/CityLinks";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
 import { useScrollReveal } from "@/lib/useScrollReveal";
@@ -223,6 +224,12 @@ export default function AppraisalsPage() {
                     </p>
                 </div>
             </section>
+
+            <CityLinks
+                title="Appraisals by City"
+                serviceSlug="appraisals"
+                linkLabel="Appraisals"
+            />
 
             <ConsultationCTA />
         </div>

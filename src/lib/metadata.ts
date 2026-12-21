@@ -3,6 +3,8 @@ import { siteUrl } from "@/lib/site";
 
 export { siteUrl } from "@/lib/site";
 export const siteName = "Attic To Basement Estate Liquidators";
+/** Short brand for title tags, where the full name gets cut off in search results. */
+export const siteShortName = "A2B Liquidators";
 export const sitePhone = "(916) 521-1077";
 export const siteOwner = "Cortnee Beggs";
 
@@ -28,7 +30,7 @@ interface PageConfig {
 
 const pages: Record<PageKey, PageConfig> = {
     home: {
-        title: "Estate Sale Services in Sacramento & Northern CA | Attic To Basement Estate Liquidators",
+        title: `Estate Sales & Liquidation in Sacramento, CA | ${siteShortName}`,
         description: `Full-service estate sales, cleanouts, and appraisals across Northern California. Call ${sitePhone} for a free consultation. 20+ years experience.`,
         path: "",
         keywords: [
@@ -40,7 +42,7 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     estateSales: {
-        title: "Professional Estate Sale Management in Sacramento | Attic To Basement Estate Liquidators",
+        title: `Estate Sale Management in Sacramento | ${siteShortName}`,
         description:
             "Professional estate sale services from setup to cleanup. Free estimates, expert pricing, and full marketing included. Serving Sacramento and Northern CA.",
         path: "/estate-sales",
@@ -53,7 +55,7 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     estateLiquidation: {
-        title: "Estate Liquidation & Cleanout Services Sacramento | Attic To Basement Estate Liquidators",
+        title: `Estate Liquidation & Cleanouts in Sacramento | ${siteShortName}`,
         description:
             "Complete estate liquidation and cleanouts for Northern California families. Fully insured, bonded, and experienced.",
         path: "/estate-liquidation",
@@ -66,7 +68,7 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     appraisals: {
-        title: "Personal Property Appraisals | Attic To Basement Estate Liquidators",
+        title: `Personal Property Appraisals in Sacramento | ${siteShortName}`,
         description:
             "Accurate appraisals for household goods, antiques, collectibles, and more. Expert valuations backed by 20+ years of experience.",
         path: "/appraisals",
@@ -79,9 +81,9 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     ourPromise: {
-        title: "Our Promise to You | Attic To Basement Estate Liquidators",
+        title: `Our Promise to You | ${siteShortName}`,
         description:
-            "Transparent, respectful, and professional estate liquidation. Learn about ABE's values and client-centered approach.",
+            "Transparent, respectful, and professional estate liquidation. Learn about our values and client-centered approach.",
         path: "/our-promise",
         keywords: [
             "trusted estate sale company",
@@ -90,7 +92,7 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     reviews: {
-        title: "Client Reviews and Testimonials | Attic To Basement Estate Liquidators",
+        title: `Client Reviews and Testimonials | ${siteShortName}`,
         description:
             "See what families across Northern California say about working with Attic To Basement Estate Liquidators. 4.5 stars across review platforms.",
         path: "/reviews",
@@ -102,7 +104,7 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     resources: {
-        title: "Resources & Partners | Attic To Basement Estate Liquidators",
+        title: `Resources & Partners | ${siteShortName}`,
         description:
             "Trusted partners and helpful resources for families navigating estate sales, probate, and life transitions in Northern California.",
         path: "/resources",
@@ -115,7 +117,7 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     contact: {
-        title: "Contact Us | Free Consultation | Attic To Basement Estate Liquidators",
+        title: `Contact Us for a Free Consultation | ${siteShortName}`,
         description: `Schedule a free, no-obligation estate sale consultation. Call ${sitePhone} or fill out our contact form. Available 24/7.`,
         path: "/contact",
         keywords: [
@@ -125,14 +127,14 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     privacy: {
-        title: "Privacy Policy | Attic To Basement Estate Liquidators",
+        title: `Privacy Policy | ${siteShortName}`,
         description:
             "How Attic To Basement Estate Liquidators collects, uses, and protects your personal information.",
         path: "/privacy",
         keywords: [],
     },
     terms: {
-        title: "Terms of Service | Attic To Basement Estate Liquidators",
+        title: `Terms of Service | ${siteShortName}`,
         description:
             "Terms and conditions for using the Attic To Basement Estate Liquidators website.",
         path: "/terms",

@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@config "../../tailwind.config.ts";
 
 /* Theme is set by a .dark class on <html>, not by the OS preference */
 @custom-variant dark (&:where(.dark, .dark *));

@@ -1,13 +1,10 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
 import { capture } from "@/lib/analytics";
 import Hero from "@/components/sections/Hero";
 import ConsultationCTA from "@/components/sections/ConsultationCTA";
 import Button from "@/components/ui/Button";
 import type { Partner, ExternalResource } from "@/lib/data/partners";
-import type { ResourcePost } from "@/lib/mdx";
 import { useScrollReveal } from "@/lib/useScrollReveal";
 
 interface GroupedPartners {
@@ -19,7 +16,6 @@ interface GroupedPartners {
 interface Props {
     groupedPartners: GroupedPartners[];
     externalResources: ExternalResource[];
-    posts: ResourcePost[];
 }
 
 function PartnerLink({ partner }: { partner: Partner }) {
@@ -99,12 +95,11 @@ function ExternalArrow() {
 export default function ResourcesPageClient({
     groupedPartners,
     externalResources,
-    posts,
 }: Props) {
     const containerRef = useScrollReveal();
 
     const hasPartners = groupedPartners.length > 0;
-    const hasResources = externalResources.length > 0 || posts.length > 0;
+    const hasResources = externalResources.length > 0;
 
     return (
         <div ref={containerRef}>
@@ -125,54 +120,6 @@ export default function ResourcesPageClient({
                             Helpful Resources
                         </h2>
                         <div className="grid gap-6 sm:grid-cols-2">
-                            {/* MDX resource posts (internal) */}
-                            {posts.map((post, i) => (
-                                <Link
-                                    key={post.slug}
-                                    href={`/resources/${post.slug}`}
-                                    className="group flex flex-col rounded-xl bg-bg-card border border-border-default overflow-hidden hover:shadow-md focus-visible:ring-2 focus-visible:ring-sage-500 focus-visible:ring-offset-2 transition-shadow duration-200 h-full"
-                                    data-reveal
-                                    data-reveal-delay={i * 100}
-                                >
-                                    {post.image && (
-                                        <div className="relative aspect-[16/9] bg-sage-50">
-                                            <Image
-                                                src={post.image}
-                                                alt={post.title}
-                                                fill
-                                                className="object-cover"
-                                                sizes="(max-width: 640px) 100vw, 50vw"
-                                            />
-                                        </div>
-                                    )}
-                                    <div className="p-6 flex flex-col flex-1 justify-between">
-                                        <div>
-                                            <h3 className="font-serif text-lg text-text-heading mb-2">
-                                                {post.title}
-                                            </h3>
-                                            <p className="text-text-secondary leading-relaxed text-sm">
-                                                {post.description}
-                                            </p>
-                                        </div>
-                                        <span className="inline-flex items-center gap-1 mt-4 text-sage-300 text-sm font-semibold">
-                                            Read more
-                                            <svg
-                                                width="14"
-                                                height="14"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="currentColor"
-                                                strokeWidth="2"
-                                                strokeLinecap="round"
-                                                strokeLinejoin="round"
-                                            >
-                                                <path d="M5 12h14M12 5l7 7-7 7" />
-                                            </svg>
-                                        </span>
-                                    </div>
-                                </Link>
-                            ))}
-
                             {/* External resource links */}
                             {externalResources.map((resource, i) => (
                                 <a
@@ -182,9 +129,7 @@ export default function ResourcesPageClient({
                                     rel="noopener noreferrer"
                                     className="flex flex-col rounded-xl bg-bg-card border border-border-default p-6 hover:shadow-md transition-shadow duration-200 h-full"
                                     data-reveal
-                                    data-reveal-delay={
-                                        (posts.length + i) * 100
-                                    }
+                                    data-reveal-delay={i * 100}
                                     onClick={() =>
                                         capture(
                                             "resource_link_clicked",

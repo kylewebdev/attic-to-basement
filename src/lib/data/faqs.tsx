@@ -106,7 +106,7 @@ export const faq: FAQItem[] = [
                     <li>EstateSales.org</li>
                     <li>EstateSales.net</li>
                     <li>
-                        ABELs email distribution list (approximately 25,000
+                        Our email distribution list (approximately 25,000
                         subscribers)
                     </li>
                     <li>

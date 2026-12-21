@@ -8,9 +8,31 @@
 - [x] Complete production-build, lint, and generated-output validation (36 sitemap URLs/canonicals/Open Graph URLs).
 - [x] Publish the code fix (`c6c9e84`, pushed to `main`).
 - [x] Verify corrected metadata, sitemap, and robots on production after deployment (all 36 URLs return 200 with new-domain canonicals/Open Graph URLs).
-- [ ] Kyle: correct Vercel domain redirects and recheck chains.
-- [ ] Kyle: verify/complete Search Console Change of Address and submit corrected sitemap after technical validation.
+- [x] Vercel www redirects are now permanent (308) on both domains (homepage and `/contact` sampled December 21, 2026). Old HTTP URLs still take two hops.
+- [x] Search Console Change of Address active for old apex and www; corrected sitemap submitted (verified December 21, 2026).
+- [x] Link to the 24 city/service pages from the main site; 16 are discovered but not crawled, and no main page links to them.
 - [ ] Cortnee: confirm priority services and authoritative public profiles; update their website links.
 - [ ] Record indexing and combined old/new Search Console clicks and impressions once data is available.
 
 Evidence, acceptance criteria, and account handoff: [domain migration runbook](runbooks/domain-migration.md).
+
+## SEO fixes — December 21, 2026 (merged to `main`)
+
+- [x] Unique copy for all 24 city pages in `src/lib/data/city-content.ts`, based on real 2026 listings.
+- [x] City links on `/estate-sales`, `/estate-liquidation`, and `/appraisals`; nearby-city links on every city page.
+- [x] Shorter titles using "A2B Liquidators" as the short brand (replaces "ABE Liquidators").
+- [x] Sales expire at 5 PM Pacific instead of 5 PM server time; `/estate-sales` revalidates hourly.
+- [x] Business schema: photo, corrected EstateSales.net profile, BBB profile, short brand name.
+- [x] Sitemap: real dates only, articles removed (33 URLs).
+- [x] Resource articles removed. `/resources` (partners) stays noindex.
+- [ ] Cortnee: review the city page copy.
+- [ ] Publish, then request indexing for the eight appraisals pages not yet requested.
+- [ ] Later: consider merging the city appraisals pages into `/appraisals`.
+
+## Analytics fixes — December 21, 2026
+
+- [x] Custom events go to Google Analytics only; they were also firing the Google Ads phone conversion.
+- [x] City/service pages send `phone_number_clicked` instead of `service_area_phone_clicked`.
+- [x] GA4: `phone_number_clicked` is a key event; event data retention raised to 14 months.
+- [ ] GA4: remove the `generate_lead` rule (fires on every `/contact` page view) once confirmed that Google Ads does not import it.
+- [ ] GA4: add office and home IPs to the internal traffic rule, then activate the filter.

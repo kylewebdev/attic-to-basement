@@ -13,7 +13,8 @@ const sameAs = [
     "https://www.google.com/maps/place/Attic+To+Basement+Estate+Liquidators/data=!4m2!3m1!1s0x0:0xfb929a50e6a0072a?sa=X&ved=1t:2428&hl=en&ictx=111",
     "https://www.yelp.com/biz/attic-to-basement-estate-liquidators-sacramento",
     "https://estatesales.org/estate-sale-companies/attic-to-basement-estate-liquidators-23935",
-    "https://estatesales.net/companies/CA/Citrus-Heights/95610/156176",
+    "https://www.estatesales.net/companies/CA/Sacramento/95821/156176",
+    "https://www.bbb.org/us/ca/sacramento/profile/estate-liquidators/attic-to-basement-estate-liquidators-1156-90098497",
 ];
 
 export function getLocalBusinessSchema() {
@@ -22,7 +23,7 @@ export function getLocalBusinessSchema() {
         "@type": "ProfessionalService",
         "@id": businessId,
         name: businessName,
-        alternateName: "ABE Liquidators",
+        alternateName: ["A2B Liquidators", "ABE Liquidators"],
         url: siteUrl,
         telephone: "+19165211077",
         priceRange: "$",
@@ -34,7 +35,7 @@ export function getLocalBusinessSchema() {
             addressCountry: "US",
         },
         logo: `${siteUrl}/logo.webp`,
-        image: `${siteUrl}/logo.webp`,
+        image: `${siteUrl}/lo.jpg`,
         sameAs,
         founder: {
             "@type": "Person",

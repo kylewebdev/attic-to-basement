@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -7,7 +8,8 @@ import {
     getCityBySlug,
     getServiceBySlug,
 } from "@/lib/data/service-areas";
-import { siteUrl, siteName } from "@/lib/metadata";
+import { getCityContent } from "@/lib/data/city-content";
+import { siteUrl, siteName, siteShortName } from "@/lib/metadata";
 import {
     getServiceAreaSchema,
     getServiceAreaBreadcrumbSchema,
@@ -34,8 +36,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
     if (!city || !service) return {};
 
-    const title = `${service.name} in ${city.city}, CA | ${siteName}`;
-    const description = service.metaDescription(city.city, city.county);
+    const title = `${service.titleName} in ${city.city}, CA | ${siteShortName}`;
+    const content = getCityContent(city.slug);
+    const { metaDescription: description } =
+        service.slug === "estate-sales"
+            ? content.estateSales
+            : content.appraisals;
     const url = `${siteUrl}/services/${city.slug}/${service.slug}`;
 
     return {
@@ -81,6 +87,15 @@ export default async function ServiceAreaPage({ params }: PageProps) {
 
     if (!city || !service) notFound();
 
+    const content = getCityContent(city.slug);
+    const copy =
+        service.slug === "estate-sales"
+            ? content.estateSales
+            : content.appraisals;
+    const nearbyCities = content.nearby
+        .map(getCityBySlug)
+        .filter((nearby) => nearby !== undefined);
+
     const otherService = services.find((s) => s.slug !== service.slug);
     const otherServicePath = otherService
         ? `/services/${city.slug}/${otherService.slug}`
@@ -99,10 +114,7 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                     __html: JSON.stringify(
                         getServiceAreaSchema({
                             serviceName: service.name,
-                            description: service.description(
-                                city.city,
-                                city.county
-                            ),
+                            description: copy.intro[0],
                             path: `/services/${city.slug}/${service.slug}`,
                             city: city.city,
                             county: city.county,
@@ -133,12 +145,50 @@ export default async function ServiceAreaPage({ params }: PageProps) {
 
             {/* Intro */}
             <section className="py-16 md:py-24 bg-bg-primary">
-                <div className="max-w-3xl mx-auto px-4">
-                    <p className="text-lg text-text-body leading-relaxed">
-                        {service.intro(city.city, city.county)}
-                    </p>
+                <div className="max-w-3xl mx-auto px-4 space-y-6">
+                    {copy.intro.map((paragraph) => (
+                        <p
+                            key={paragraph}
+                            className="text-lg text-text-body leading-relaxed"
+                        >
+                            {paragraph}
+                        </p>
+                    ))}
                 </div>
             </section>
+
+            {/* Past sales */}
+            {service.slug === "estate-sales" && (
+                <section className="py-16 md:py-24 bg-bg-alt">
+                    <div className="max-w-3xl mx-auto px-4">
+                        <h2 className="font-serif text-3xl md:text-4xl text-text-heading text-center">
+                            Past Estate Sales in {city.city}
+                        </h2>
+                        <ul className="mt-12 divide-y divide-border-default border-y border-border-default">
+                            {content.estateSales.pastSales.map((sale) => (
+                                <li key={sale.title} className="py-5">
+                                    <h3 className="font-serif text-xl text-text-heading">
+                                        {sale.title}
+                                    </h3>
+                                    <p className="mt-1 text-text-secondary">
+                                        {sale.when}
+                                        {" · "}
+                                        {sale.detail}
+                                    </p>
+                                </li>
+                            ))}
+                        </ul>
+                        <p className="mt-6 text-center text-text-secondary">
+                            <Link
+                                href="/estate-sales"
+                                className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
+                            >
+                                See our upcoming estate sales
+                            </Link>
+                        </p>
+                    </div>
+                </section>
+            )}
 
             {/* What's Included */}
             <section className="py-16 md:py-24 bg-bg-alt">
@@ -210,10 +260,11 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                     <h2 className="font-serif text-3xl md:text-4xl text-text-heading">
                         Serving {city.city} and {city.county} County
                     </h2>
-                    <p className="mt-4 text-lg text-text-secondary max-w-xl mx-auto">
-                        Attic To Basement Estate Liquidators is proud to serve
-                        families in {city.city} and the surrounding{" "}
-                        {city.county} County communities. We are fully insured,
+                    <p className="mt-6 text-lg text-text-body leading-relaxed text-left">
+                        {copy.local}
+                    </p>
+                    <p className="mt-6 text-lg text-text-secondary max-w-xl mx-auto">
+                        We are fully insured,
                         bonded, and{" "}
                         <a
                             href="https://www.bbb.org/us/ca/sacramento/profile/estate-liquidators/attic-to-basement-estate-liquidators-1156-90098497"
@@ -224,6 +275,24 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                             BBB accredited
                         </a>
                         , with over 20 years of combined experience.
+                    </p>
+                    <p className="mt-6 text-text-secondary">
+                        We also offer {service.name.toLowerCase()} nearby in{" "}
+                        {nearbyCities.map((nearby, i) => (
+                            <Fragment key={nearby.slug}>
+                                {i > 0 &&
+                                    (i === nearbyCities.length - 1
+                                        ? ", and "
+                                        : ", ")}
+                                <Link
+                                    href={`/services/${nearby.slug}/${service.slug}`}
+                                    className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
+                                >
+                                    {nearby.city}
+                                </Link>
+                            </Fragment>
+                        ))}
+                        .
                     </p>
                 </div>
             </section>

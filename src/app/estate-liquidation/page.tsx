@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Hero from "@/components/sections/Hero";
 import ConsultationCTA from "@/components/sections/ConsultationCTA";
+import CityLinks from "@/components/sections/CityLinks";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
 import AccordionItem from "@/components/ui/AccordionItem";
@@ -89,7 +90,7 @@ export default function EstateLiquidationPage() {
             <section className="py-16 md:py-24 bg-bg-alt">
                 <div className="max-w-4xl mx-auto px-4">
                     <div data-reveal>
-                        <SectionHeading title="Why Families Choose ABE Liquidators" />
+                        <SectionHeading title="Why Families Choose A2B Liquidators" />
                     </div>
                     <ul className="mt-12 grid gap-4 sm:grid-cols-2">
                         {differentiators.map((item, i) => (
@@ -166,6 +167,12 @@ export default function EstateLiquidationPage() {
                     </div>
                 </div>
             </section>
+
+            <CityLinks
+                title="Estate Sales by City"
+                serviceSlug="estate-sales"
+                linkLabel="Estate sales"
+            />
 
             <ConsultationCTA />
         </div>
