@@ -1,6 +1,6 @@
 import Script from "next/script";
+import { GOOGLE_ANALYTICS_ID } from "@/lib/analytics";
 
-const GOOGLE_ANALYTICS_ID = "G-ED32Z2R4RM";
 const GOOGLE_ADS_ID = "AW-18304303495";
 const GOOGLE_ADS_PHONE_CONVERSION_ID =
     "AW-18304303495/Kvz3CKfQ9NocEIeDlphE";

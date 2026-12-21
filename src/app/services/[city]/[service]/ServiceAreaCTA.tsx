@@ -28,7 +28,8 @@ export default function ServiceAreaCTA({ serviceSlug, cityName }: ServiceAreaCTA
         href={`tel:+1${sitePhone.replace(/\D/g, "")}`}
         className="text-sage-300 hover:text-sage-400 font-semibold transition-colors"
         onClick={() =>
-          capture("service_area_phone_clicked", {
+          capture("phone_number_clicked", {
+            location: "service_area_cta",
             service: serviceSlug,
             city: cityName,
           })
