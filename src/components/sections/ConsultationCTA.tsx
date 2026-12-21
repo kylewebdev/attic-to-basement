@@ -22,7 +22,7 @@ export default function ConsultationCTA({ showForm = false }: ConsultationCTAPro
             7 days a week.
           </p>
           <PhoneLink
-            className="inline-block mt-3 text-sage-300 hover:text-sage-400 font-semibold transition-colors"
+            className="inline-flex min-h-11 items-center mt-1 text-sage-300 hover:text-sage-400 font-semibold transition-colors"
             location="consultation_cta"
           >
             Or call us: {PHONE_NUMBER}

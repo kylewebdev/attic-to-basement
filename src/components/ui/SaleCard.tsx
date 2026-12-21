@@ -32,14 +32,14 @@ export default function SaleCard({ sale }: SaleCardProps) {
                     </h3>
                 </div>
                 {sale.categories.length > 0 && (
-                    <p className="text-xs text-text-secondary mb-3">
+                    <p className="text-sm text-text-secondary mb-3">
                         {sale.categories.join(' · ')}
                     </p>
                 )}
-                <p className="text-sage-300 font-semibold text-sm mb-1">
+                <p className="text-sage-300 font-semibold mb-1">
                     {sale.dates}
                 </p>
-                <p className="text-text-secondary text-sm mb-4">{sale.area}</p>
+                <p className="text-text-secondary mb-4">{sale.area}</p>
                 {(sale.externalUrlNet || sale.externalUrlOrg) && (
                     <div className="flex flex-wrap gap-x-3 gap-y-2">
                         {sale.externalUrlNet && (
@@ -48,7 +48,7 @@ export default function SaleCard({ sale }: SaleCardProps) {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label={`Photos for ${sale.title} on EstateSales.NET`}
-                                className="inline-flex items-center justify-center px-4 py-2 rounded-lg border-2 border-sage-500 text-sage-300 hover:bg-bg-alt active:bg-sage-100 font-sans font-semibold text-sm transition-colors duration-200"
+                                className="inline-flex items-center justify-center min-h-11 px-4 py-2 rounded-lg border-2 border-sage-500 text-sage-300 hover:bg-bg-alt active:bg-sage-100 font-sans font-semibold transition-colors duration-200"
                                 onClick={() =>
                                     capture("estate_sale_link_clicked", {
                                         platform: "EstateSales.NET",
@@ -67,7 +67,7 @@ export default function SaleCard({ sale }: SaleCardProps) {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label={`Photos for ${sale.title} on EstateSales.ORG`}
-                                className="inline-flex items-center justify-center px-4 py-2 rounded-lg border-2 border-sage-500 text-sage-300 hover:bg-bg-alt active:bg-sage-100 font-sans font-semibold text-sm transition-colors duration-200"
+                                className="inline-flex items-center justify-center min-h-11 px-4 py-2 rounded-lg border-2 border-sage-500 text-sage-300 hover:bg-bg-alt active:bg-sage-100 font-sans font-semibold transition-colors duration-200"
                                 onClick={() =>
                                     capture("estate_sale_link_clicked", {
                                         platform: "EstateSales.ORG",

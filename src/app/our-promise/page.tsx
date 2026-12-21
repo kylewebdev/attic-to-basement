@@ -105,7 +105,7 @@ export default function OurPromisePage() {
                                     possible. Browse our{" "}
                                     <Link
                                         href="/estate-sales"
-                                        className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                                        className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                                     >
                                         upcoming estate sales
                                     </Link>
@@ -147,14 +147,14 @@ export default function OurPromisePage() {
                         Learn more about our{" "}
                         <Link
                             href="/estate-liquidation"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             estate liquidation
                         </Link>
                         {" "}and{" "}
                         <Link
                             href="/appraisals"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             appraisal
                         </Link>

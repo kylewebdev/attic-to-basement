@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @config "../../tailwind.config.ts";
 
+/* Theme is set by a .dark class on <html>, not by the OS preference */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ===== Semantic Theme Tokens ===== */
 :root {
   --bg-primary: #faf9f7;
@@ -10,16 +13,17 @@
   --border-muted: #d4d0cb;
   --text-heading: #1c1917;
   --text-body: #44403c;
-  --text-secondary: #78716c;
-  --text-muted: #a8a29e;
+  --text-secondary: #5f5853;
+  --text-muted: #6b645f;
   --text-dim: #d6d3d1;
-  --text-error: #dc2626;
+  --text-error: #b91c1c;
 
   /* Switchable palette aliases */
   --sage-50: #f0f3ed;
   --sage-100: #dce5d4;
   --sage-200: #bccaaf;
-  --sage-300: #6b8c55;
+  --sage-300: #4f6b3b;
+  --sage-400: #3f5530;
   --gold-400: #b8942f;
 }
 
@@ -32,7 +36,7 @@
   --text-heading: #e7e5e4;
   --text-body: #d6d3d1;
   --text-secondary: #a8a29e;
-  --text-muted: #78716c;
+  --text-muted: #9a938d;
   --text-dim: #57534e;
   --text-error: #f87171;
 
@@ -41,6 +45,7 @@
   --sage-100: #2d3529;
   --sage-200: #3d4a35;
   --sage-300: #a8b496;
+  --sage-400: #c3ccb5;
   --gold-400: #c8a951;
 }
 
@@ -51,8 +56,8 @@
   --color-sage-100: var(--sage-100);
   --color-sage-200: var(--sage-200);
   --color-sage-300: var(--sage-300);
+  --color-sage-400: var(--sage-400);
   /* Static sage shades — work in both modes */
-  --color-sage-400: #7f9268;
   --color-sage-500: #5c7a45;
   --color-sage-600: #4a6338;
   --color-sage-700: #3a4d2d;
@@ -86,6 +91,11 @@
 
 /* ===== Base Styles ===== */
 @layer base {
+  /* Keep focused and scrolled-to elements clear of the fixed header */
+  html {
+    scroll-padding-top: 9rem;
+  }
+
   body {
     @apply bg-bg-primary text-text-body font-sans antialiased;
   }
@@ -103,6 +113,10 @@
 /* ===== Form Inputs ===== */
 .form-input {
   @apply w-full rounded-lg border border-border-default bg-bg-card px-4 py-3 text-text-heading placeholder:text-text-muted focus:border-sage-500 focus:ring-1 focus:ring-sage-500 transition-colors;
+}
+
+.form-input[aria-invalid="true"] {
+  @apply border-text-error;
 }
 
 /* ===== Animations ===== */

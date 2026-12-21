@@ -150,14 +150,14 @@ export default function AppraisalsPage() {
                         Ready to move forward? Browse our{" "}
                         <Link
                             href="/estate-sales"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             upcoming estate sales
                         </Link>
                         {" "}or explore our full{" "}
                         <Link
                             href="/estate-liquidation"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             estate liquidation services
                         </Link>
@@ -195,7 +195,7 @@ export default function AppraisalsPage() {
                             href="https://www.bbb.org/us/ca/sacramento/profile/estate-liquidators/attic-to-basement-estate-liquidators-1156-90098497"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                             onClick={() =>
                                 capture("appraisals_bbb_link_clicked", {
                                     location: "appraisals_credentials",
@@ -208,7 +208,7 @@ export default function AppraisalsPage() {
                         See what our clients say in our{" "}
                         <Link
                             href="/reviews"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             reviews
                         </Link>
@@ -216,7 +216,7 @@ export default function AppraisalsPage() {
                         Learn about{" "}
                         <Link
                             href="/our-promise"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             our promise to you
                         </Link>

@@ -33,7 +33,7 @@ export default function Button({
   const styles = [
     "inline-flex items-center justify-center",
     "px-6 py-3 rounded-lg",
-    "font-sans font-semibold text-sm",
+    "font-sans font-semibold",
     "transition-colors duration-200",
     "min-h-11 min-w-11", // 44px touch target
     variantStyles[variant],

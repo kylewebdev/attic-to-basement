@@ -14,9 +14,12 @@ export default function ServiceArea() {
   const { start, duration } = getSectionPosition(4);
 
   useGSAP(() => {
-    // Mobile: show completed map, skip scroll-scrub animation
+    // Mobile or reduced motion: show completed map, skip scroll-scrub animation
     const isMobile = window.matchMedia("(max-width: 639px)").matches;
-    if (isMobile) {
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    if (isMobile || prefersReducedMotion) {
       setAnimated(false);
       return;
     }
@@ -136,7 +139,7 @@ export default function ServiceArea() {
           . We will figure it out. Or{" "}
           <Link
             href="/contact"
-            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors font-semibold"
+            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors font-semibold"
           >
             schedule a free consultation
           </Link>

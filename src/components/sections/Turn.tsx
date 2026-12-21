@@ -131,7 +131,7 @@ export default function Turn() {
                         does. Learn more about{" "}
                         <Link
                             href="/our-promise"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             our promise
                         </Link>

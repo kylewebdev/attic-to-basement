@@ -2,7 +2,10 @@
 
 import { useRef } from "react";
 import Image from "next/image";
+import { capture } from "@/lib/analytics";
 import { gsap, useGSAP } from "@/lib/gsap";
+import Button from "@/components/ui/Button";
+import PhoneLink, { PHONE_NUMBER } from "@/components/ui/PhoneLink";
 import { useScrollStory, getSectionPosition } from "./ScrollStory";
 
 export default function Hook() {
@@ -24,6 +27,7 @@ export default function Hook() {
             const subtext = sectionRef.current.querySelector(
                 "[data-hook-subtext]",
             );
+            const cta = sectionRef.current.querySelector("[data-hook-cta]");
             const arrow = sectionRef.current.querySelector("[data-hook-arrow]");
 
             // Skip entrance animation for reduced motion
@@ -42,6 +46,13 @@ export default function Hook() {
             if (subtext) {
                 loadTl.from(
                     subtext,
+                    { opacity: 0, y: 20, duration: 0.8, ease: "power2.out" },
+                    "-=0.5",
+                );
+            }
+            if (cta) {
+                loadTl.from(
+                    cta,
                     { opacity: 0, y: 20, duration: 0.8, ease: "power2.out" },
                     "-=0.5",
                 );
@@ -135,7 +146,7 @@ export default function Hook() {
                 />
             </div>
 
-            <div className="sticky top-0 min-h-screen flex items-center justify-center relative z-10">
+            <div className="sticky top-0 min-h-screen pt-40 pb-24 flex items-center justify-center relative z-10">
                 <div className="max-w-4xl mx-auto px-4 text-center">
                     <h1
                         data-hook-headline
@@ -152,6 +163,30 @@ export default function Hook() {
                         through a home full of belongings can feel impossible.
                         You do not have to carry it alone.
                     </p>
+                    <div
+                        data-hook-cta
+                        className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6"
+                    >
+                        <div
+                            onClick={() =>
+                                capture("cta_clicked", {
+                                    label: "Free Consultation",
+                                    location: "home_hero",
+                                    destination: "/contact",
+                                })
+                            }
+                        >
+                            <Button href="/contact" variant="primary">
+                                Free Consultation
+                            </Button>
+                        </div>
+                        <PhoneLink
+                            className="inline-flex min-h-11 items-center font-semibold text-sage-300 hover:text-sage-400 transition-colors"
+                            location="home_hero"
+                        >
+                            Or call {PHONE_NUMBER}
+                        </PhoneLink>
+                    </div>
                 </div>
 
                 {/* Scroll indicator */}

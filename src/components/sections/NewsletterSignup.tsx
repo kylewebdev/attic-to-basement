@@ -16,9 +16,8 @@ export default function NewsletterSignup() {
             >
                 {/* Contour line group — flowing organic curves */}
                 <g
-                    stroke="currentColor"
+                    stroke="#7f9268"
                     strokeWidth="1"
-                    className="text-sage-400"
                     opacity="0.18"
                 >
                     {/* Outer contours — large sweeping curves */}
@@ -74,7 +73,7 @@ export default function NewsletterSignup() {
                         href="https://estatesales.org/subscriber/company/add/23935"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center px-6 py-3 rounded-lg font-sans font-semibold text-sm transition-colors duration-200 min-h-11 min-w-11 bg-white text-sage-700 hover:bg-white/85 active:bg-white/75"
+                        className="inline-flex items-center justify-center px-6 py-3 rounded-lg font-sans font-semibold transition-colors duration-200 min-h-11 min-w-11 bg-white text-sage-700 hover:bg-white/85 active:bg-white/75"
                         onClick={() =>
                             capture("newsletter_signup_clicked", {
                                 location: "newsletter_section",

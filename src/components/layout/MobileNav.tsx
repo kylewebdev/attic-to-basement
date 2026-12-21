@@ -40,10 +40,10 @@ export default function MobileNav({ isOpen, onClose }: MobileNavProps) {
   useEffect(() => {
     if (isOpen) {
       previousFocusRef.current = document.activeElement as HTMLElement;
-      // Delay focus to allow drawer animation to start
-      requestAnimationFrame(() => {
-        closeButtonRef.current?.focus();
-      });
+      // Elements in a hidden container can't take focus, so reveal it first.
+      // preventScroll: the drawer is still off-screen when focus moves.
+      if (overlayRef.current) overlayRef.current.style.visibility = "visible";
+      closeButtonRef.current?.focus({ preventScroll: true });
     } else if (previousFocusRef.current) {
       previousFocusRef.current.focus();
       previousFocusRef.current = null;
@@ -89,13 +89,14 @@ export default function MobileNav({ isOpen, onClose }: MobileNavProps) {
 
     if (isOpen) {
       document.body.style.overflow = "hidden";
-      gsap.to(overlayRef.current, { opacity: 1, visibility: "visible", duration: 0.3 });
+      gsap.to(overlayRef.current, { opacity: 1, duration: 0.3, overwrite: true });
       gsap.to(drawerRef.current, { x: 0, duration: 0.4, ease: "power3.out" });
     } else {
       gsap.to(drawerRef.current, { x: "100%", duration: 0.3, ease: "power3.in" });
       gsap.to(overlayRef.current, {
         opacity: 0,
         duration: 0.3,
+        overwrite: true,
         onComplete: () => {
           if (overlayRef.current) overlayRef.current.style.visibility = "hidden";
           document.body.style.overflow = "";
