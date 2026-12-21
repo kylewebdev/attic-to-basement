@@ -146,21 +146,21 @@ export default function ReviewsPage() {
                     We offer{" "}
                     <Link
                         href="/estate-sales"
-                        className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                        className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                     >
                         estate sales
                     </Link>
                     ,{" "}
                     <Link
                         href="/estate-liquidation"
-                        className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                        className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                     >
                         full-service estate liquidation
                     </Link>
                     , and{" "}
                     <Link
                         href="/appraisals"
-                        className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                        className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                     >
                         professional appraisals
                     </Link>

@@ -126,7 +126,7 @@ export default function EstateSalesPage() {
                                 Looking for estate liquidation help?{" "}
                                 <Link
                                     href="/contact"
-                                    className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                                    className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                                 >
                                     Schedule a free consultation
                                 </Link>
@@ -175,7 +175,7 @@ export default function EstateSalesPage() {
                         href="https://www.bbb.org/us/ca/sacramento/profile/estate-liquidators/attic-to-basement-estate-liquidators-1156-90098497"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                        className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         onClick={() =>
                             capture("external_review_platform_clicked", {
                                 platform: "BBB",
@@ -213,14 +213,14 @@ export default function EstateSalesPage() {
                         Learn more about our{" "}
                         <Link
                             href="/estate-liquidation"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             estate liquidation services
                         </Link>
                         {" "}or get an{" "}
                         <Link
                             href="/appraisals"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             accurate appraisal
                         </Link>

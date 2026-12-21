@@ -1,19 +1,72 @@
 "use client";
 
-import { useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { capture, captureException } from "@/lib/analytics";
 import Button from "@/components/ui/Button";
 import PhoneLink from "@/components/ui/PhoneLink";
 
+type RequiredField = "name" | "email" | "description";
+type FieldErrors = Partial<Record<RequiredField, string>>;
+
+const REQUIRED_FIELDS: RequiredField[] = ["name", "email", "description"];
+
+const MISSING_MESSAGES: Record<RequiredField, string> = {
+  name: "Please enter your name.",
+  email: "Please enter your email address.",
+  description: "Please tell us briefly how we can help.",
+};
+
+function getFieldErrors(form: HTMLFormElement): FieldErrors {
+  const errors: FieldErrors = {};
+  for (const name of REQUIRED_FIELDS) {
+    const field = form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
+    if (field.validity.valueMissing) {
+      errors[name] = MISSING_MESSAGES[name];
+    } else if (!field.validity.valid) {
+      errors[name] = "Please enter a valid email address, like you@example.com.";
+    }
+  }
+  return errors;
+}
+
+function FieldError({ id, message }: { id: string; message?: string }) {
+  if (!message) return null;
+  return (
+    <p id={id} className="mt-1 text-sm text-text-error">
+      {message}
+    </p>
+  );
+}
+
 export default function ConsultationForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [errors, setErrors] = useState<FieldErrors>({});
   const submissionId = useRef<string | null>(null);
+  const successRef = useRef<HTMLDivElement>(null);
+
+  // The form is replaced by a much shorter message, so bring it into view
+  useEffect(() => {
+    if (status === "success") successRef.current?.focus();
+  }, [status]);
+
+  function clearError(name: RequiredField) {
+    setErrors((prev) => (prev[name] ? { ...prev, [name]: undefined } : prev));
+  }
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setStatus("submitting");
 
     const form = e.currentTarget;
+    const fieldErrors = getFieldErrors(form);
+    setErrors(fieldErrors);
+    const firstInvalid = REQUIRED_FIELDS.find((name) => fieldErrors[name]);
+    if (firstInvalid) {
+      (form.elements.namedItem(firstInvalid) as HTMLElement).focus();
+      return;
+    }
+
+    setStatus("submitting");
+
     const data = new FormData(form);
     submissionId.current ??= crypto.randomUUID();
     data.set("submission_id", submissionId.current);
@@ -56,7 +109,7 @@ export default function ConsultationForm() {
 
   if (status === "success") {
     return (
-      <div role="status" aria-live="polite" className="rounded-xl bg-bg-alt border border-sage-200 p-8 text-center">
+      <div ref={successRef} tabIndex={-1} role="status" className="rounded-xl bg-bg-alt border border-sage-200 p-8 text-center">
         <p className="font-serif text-2xl text-text-heading mb-2">Thank you!</p>
         <p className="text-text-secondary">
           We&apos;ve received your message and will be in touch within 24 hours.
@@ -68,7 +121,7 @@ export default function ConsultationForm() {
   const isSubmitting = status === "submitting";
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form onSubmit={handleSubmit} noValidate className="space-y-5">
       {/* Honeypot — hidden from humans, catches bots */}
       <input
         type="text"
@@ -83,7 +136,7 @@ export default function ConsultationForm() {
 
       <div>
         <label htmlFor="name" className="block text-sm font-semibold text-text-body mb-1">
-          Name <span className="text-sage-500">*</span>
+          Name <span className="text-sage-300">*</span>
         </label>
         <input
           type="text"
@@ -92,7 +145,11 @@ export default function ConsultationForm() {
           required
           className="form-input"
           placeholder="Your full name"
+          aria-invalid={errors.name ? true : undefined}
+          aria-describedby={errors.name ? "name-error" : undefined}
+          onChange={() => clearError("name")}
         />
+        <FieldError id="name-error" message={errors.name} />
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -110,7 +167,7 @@ export default function ConsultationForm() {
         </div>
         <div>
           <label htmlFor="email" className="block text-sm font-semibold text-text-body mb-1">
-            Email <span className="text-sage-500">*</span>
+            Email <span className="text-sage-300">*</span>
           </label>
           <input
             type="email"
@@ -119,7 +176,11 @@ export default function ConsultationForm() {
             required
             className="form-input"
             placeholder="you@example.com"
+            aria-invalid={errors.email ? true : undefined}
+            aria-describedby={errors.email ? "email-error" : undefined}
+            onChange={() => clearError("email")}
           />
+          <FieldError id="email-error" message={errors.email} />
         </div>
       </div>
 
@@ -173,7 +234,7 @@ export default function ConsultationForm() {
 
       <div>
         <label htmlFor="description" className="block text-sm font-semibold text-text-body mb-1">
-          How can we help? <span className="text-sage-500">*</span>
+          How can we help? <span className="text-sage-300">*</span>
         </label>
         <textarea
           id="description"
@@ -182,7 +243,11 @@ export default function ConsultationForm() {
           rows={4}
           className="form-input resize-y"
           placeholder="Tell us briefly about your situation..."
+          aria-invalid={errors.description ? true : undefined}
+          aria-describedby={errors.description ? "description-error" : undefined}
+          onChange={() => clearError("description")}
         />
+        <FieldError id="description-error" message={errors.description} />
       </div>
 
       <fieldset>

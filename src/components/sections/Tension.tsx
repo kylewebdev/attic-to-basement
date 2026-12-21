@@ -27,19 +27,9 @@ export default function Tension() {
   useGSAP(() => {
     if (!sectionRef.current) return;
 
-    const rootStyle = getComputedStyle(document.documentElement);
-    const headingColor = rootStyle.getPropertyValue("--text-heading").trim();
-    const dimColor = rootStyle.getPropertyValue("--text-dim").trim();
-
-    // Mobile: show text at final color, skip scroll-scrub animation
-    const isMobile = window.matchMedia("(max-width: 639px)").matches;
-    if (isMobile) {
-      const words = sectionRef.current.querySelectorAll("[data-word]");
-      words.forEach((w) => {
-        (w as HTMLElement).style.color = headingColor;
-      });
-      return;
-    }
+    // Text is fully legible by default; only the desktop scrub dims it.
+    // Mobile uses the ScrollStory fade-ins instead.
+    if (window.matchMedia("(max-width: 639px)").matches) return;
 
     registerSection(start, duration, (tl, s, d) => {
       if (!sectionRef.current) return;
@@ -62,8 +52,8 @@ export default function Tension() {
 
         tl.fromTo(
           word,
-          { color: dimColor },
-          { color: headingColor, duration: wordDur, ease: "power1.out" },
+          { opacity: 0.3 },
+          { opacity: 1, duration: wordDur, ease: "power1.out" },
           wordStart
         );
 
@@ -83,7 +73,7 @@ export default function Tension() {
     >
       <div className="sm:sticky sm:top-0 min-h-screen flex items-center justify-center">
         <div className="max-w-3xl mx-auto px-4">
-          <p className="font-serif text-2xl md:text-3xl lg:text-4xl leading-relaxed md:leading-relaxed lg:leading-relaxed text-center text-text-dim">
+          <p className="font-serif text-2xl md:text-3xl lg:text-4xl leading-relaxed md:leading-relaxed lg:leading-relaxed text-center text-text-heading">
             {words.map((word, i) => (
               <span key={i} data-word data-animate className="inline">
                 {word}{" "}

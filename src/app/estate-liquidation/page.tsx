@@ -76,7 +76,7 @@ export default function EstateLiquidationPage() {
                         Need an accurate appraisal first?{" "}
                         <Link
                             href="/appraisals"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             Learn about our appraisal services
                         </Link>
@@ -124,7 +124,7 @@ export default function EstateLiquidationPage() {
                     >
                         <Link
                             href="/reviews"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             Read what families say about working with us
                         </Link>
@@ -132,7 +132,7 @@ export default function EstateLiquidationPage() {
                         Browse our{" "}
                         <Link
                             href="/estate-sales"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             upcoming estate sales
                         </Link>
@@ -140,7 +140,7 @@ export default function EstateLiquidationPage() {
                         Learn about{" "}
                         <Link
                             href="/our-promise"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             our promise to you
                         </Link>

@@ -8,29 +8,16 @@ import TestimonialCard from "@/components/ui/TestimonialCard";
 import Button from "@/components/ui/Button";
 import { homepageTestimonials as testimonials, stats } from "@/lib/data/testimonials";
 
+function formatStat(value: number, decimals = 0) {
+  return decimals > 0 ? value.toFixed(decimals) : Math.round(value).toString();
+}
+
 export default function SocialProof() {
   const sectionRef = useRef<HTMLElement>(null);
   const { registerSection } = useScrollStory();
   const { start, duration } = getSectionPosition(5);
 
   useGSAP(() => {
-    // Mobile: set stat numbers to final values, skip scroll-scrub animation
-    const isMobile = window.matchMedia("(max-width: 639px)").matches;
-    if (isMobile) {
-      if (!sectionRef.current) return;
-      const statNumbers = sectionRef.current.querySelectorAll("[data-stat-number]");
-      statNumbers.forEach((el) => {
-        const target = parseFloat(el.getAttribute("data-target") || "0");
-        const decimals = parseInt(el.getAttribute("data-decimals") || "0");
-        if (target > 0) {
-          el.textContent = decimals > 0
-            ? target.toFixed(decimals)
-            : Math.round(target).toString();
-        }
-      });
-      return;
-    }
-
     registerSection(start, duration, (tl, s, d) => {
       if (!sectionRef.current) return;
 
@@ -71,12 +58,13 @@ export default function SocialProof() {
         );
       });
 
-      // Animate counter numbers (use tl.to so values count UP with scrub)
+      // Final values are rendered by default; only the desktop scrub counts up from 0
       statNumbers.forEach((el) => {
         const target = parseFloat(el.getAttribute("data-target") || "0");
         const decimals = parseInt(el.getAttribute("data-decimals") || "0");
         if (target > 0) {
           const proxy = { val: 0 };
+          el.textContent = formatStat(0, decimals);
           tl.to(
             proxy,
             {
@@ -84,9 +72,7 @@ export default function SocialProof() {
               duration: d * 0.2,
               ease: "none",
               onUpdate: () => {
-                el.textContent = decimals > 0
-                  ? proxy.val.toFixed(decimals)
-                  : Math.round(proxy.val).toString();
+                el.textContent = formatStat(proxy.val, decimals);
               },
             },
             s + d * 0.55
@@ -166,7 +152,7 @@ export default function SocialProof() {
                       data-target={stat.value}
                       data-decimals={stat.decimals || 0}
                     >
-                      0
+                      {formatStat(Number(stat.value), stat.decimals)}
                     </span>
                     {stat.suffix}
                   </div>

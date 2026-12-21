@@ -120,21 +120,21 @@ export default function ContactPage() {
                         Learn more:{" "}
                         <Link
                             href="/our-promise"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             Our Promise
                         </Link>
                         {" · "}
                         <Link
                             href="/reviews"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             Reviews
                         </Link>
                         {" · "}
                         <Link
                             href="/estate-sales"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             Upcoming Sales
                         </Link>

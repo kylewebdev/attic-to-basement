@@ -16,9 +16,8 @@ export default function NewsletterSignup() {
             >
                 {/* Contour line group — flowing organic curves */}
                 <g
-                    stroke="currentColor"
+                    stroke="#7f9268"
                     strokeWidth="1"
-                    className="text-sage-400"
                     opacity="0.18"
                 >
                     {/* Outer contours — large sweeping curves */}

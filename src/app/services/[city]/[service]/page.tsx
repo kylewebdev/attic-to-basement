@@ -219,7 +219,7 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                             href="https://www.bbb.org/us/ca/sacramento/profile/estate-liquidators/attic-to-basement-estate-liquidators-1156-90098497"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             BBB accredited
                         </a>
@@ -258,7 +258,7 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                                 {service.crossLinkText(city.city)}.{" "}
                                 <Link
                                     href={otherServicePath}
-                                    className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                                    className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                                 >
                                     Learn more
                                 </Link>
@@ -267,14 +267,14 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                         <p>
                             <Link
                                 href={service.parentPaths[0]}
-                                className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                                className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                             >
                                 View our {service.name.toLowerCase()} page
                             </Link>
                             {" · "}
                             <Link
                                 href="/reviews"
-                                className="text-sage-300 underline underline-offset-2 hover:text-sage-500 transition-colors"
+                                className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                             >
                                 Read client reviews
                             </Link>

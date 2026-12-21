@@ -81,7 +81,7 @@ export default async function ResourcePostPage({ params }: PageProps) {
                 <div className="max-w-3xl mx-auto px-4">
                     <Link
                         href="/resources"
-                        className="inline-flex items-center gap-1 text-sm text-sage-300 hover:text-sage-500 transition-colors mb-8"
+                        className="inline-flex items-center gap-1 text-sm text-sage-300 hover:text-sage-400 transition-colors mb-8"
                     >
                         <svg
                             width="16"
@@ -131,7 +131,7 @@ export default async function ResourcePostPage({ params }: PageProps) {
                         </div>
                     )}
 
-                    <div className="prose prose-lg max-w-none text-text-body prose-headings:font-serif prose-headings:text-text-heading prose-a:text-sage-300 prose-a:hover:text-sage-500 prose-strong:text-text-heading">
+                    <div className="prose prose-lg max-w-none text-text-body prose-headings:font-serif prose-headings:text-text-heading prose-a:text-sage-300 prose-a:hover:text-sage-400 prose-strong:text-text-heading">
                         <MDXRemote source={post.content} />
                     </div>
                 </div>

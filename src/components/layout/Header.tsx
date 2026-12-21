@@ -74,7 +74,7 @@ export default function Header({ hasAnnouncement = true }: { hasAnnouncement?: b
               alt="Attic to Basement Estate Liquidators"
               width={160}
               height={120}
-              className={`w-auto invert transition-[height] duration-300 ${scrolled ? "h-9" : "h-14"}`}
+              className={`w-auto dark:invert transition-[height] duration-300 ${scrolled ? "h-9" : "h-14"}`}
               priority
             />
           </Link>
