@@ -47,7 +47,7 @@ export default function ContactPage() {
                                         Phone
                                     </p>
                                     <PhoneLink
-                                        className="text-lg text-sage-300 hover:text-sage-400 font-semibold transition-colors"
+                                        className="inline-flex min-h-11 items-center text-lg text-sage-300 hover:text-sage-400 font-semibold transition-colors"
                                         location="contact_page"
                                     />
                                     <p className="text-sm text-text-secondary mt-1">
@@ -74,7 +74,7 @@ export default function ContactPage() {
                                         href="https://www.instagram.com/abe.liquidators"
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sage-300 hover:text-sage-400 font-semibold transition-colors"
+                                        className="inline-flex min-h-11 items-center text-sage-300 hover:text-sage-400 font-semibold transition-colors"
                                         onClick={() =>
                                             capture("social_link_clicked", {
                                                 platform: "Instagram",

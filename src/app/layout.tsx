@@ -65,6 +65,12 @@ export default function RootLayout({
                 <ThemeProvider>
                     <JsonLd data={getLocalBusinessSchema()} />
                     <SmoothScroll>
+                        <a
+                            href="#main-content"
+                            className="sr-only focus:not-sr-only focus:fixed focus:top-14 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-sage-500 focus:text-white focus:font-semibold"
+                        >
+                            Skip to main content
+                        </a>
                         <AnnouncementBar />
                         <Header hasAnnouncement={hasAnnouncement} />
                         <main id="main-content">{children}</main>

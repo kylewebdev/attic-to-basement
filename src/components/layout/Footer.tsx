@@ -78,26 +78,26 @@ export default function Footer() {
                             height={120}
                             className="h-24 w-auto mb-6 dark:invert"
                         />
-                        <p className="text-sm text-text-secondary mt-1">
+                        <p className="text-text-secondary mt-1">
                             Professional estate sales, liquidation, and
                             appraisal services across Sacramento and Northern
                             California.
                         </p>
-                        <p className="text-sm text-text-secondary mt-1">
+                        <p className="text-text-secondary mt-1">
                             Sacramento, CA 95821
                         </p>
                         <PhoneLink
-                            className="inline-block mt-3 text-sage-300 hover:text-sage-400 font-semibold transition-colors"
+                            className="inline-block mt-1 py-2.5 text-sage-300 hover:text-sage-400 font-semibold transition-colors"
                             location="footer"
                         />
-                        <div className="mt-4 flex flex-wrap items-center gap-4">
+                        <div className="mt-2 -ml-3 flex flex-wrap items-center">
                             {socialLinks.map((social) => (
                                 <a
                                     key={social.label}
                                     href={social.href}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-text-secondary hover:text-text-heading transition-colors"
+                                    className="flex h-11 w-11 items-center justify-center text-text-secondary hover:text-text-heading transition-colors"
                                     aria-label={`${social.label} (opens in a new tab)`}
                                     onClick={() =>
                                         capture("social_link_clicked", {
@@ -122,12 +122,12 @@ export default function Footer() {
                     {/* Navigation */}
                     <nav aria-label="Footer navigation">
                         <h2 className="font-sans text-base font-semibold text-text-heading mb-3">Pages</h2>
-                        <ul className="space-y-2">
+                        <ul>
                             {navLinks.map((link) => (
                                 <li key={link.href}>
                                     <Link
                                         href={link.href}
-                                        className="text-sm text-text-secondary hover:text-text-heading transition-colors"
+                                        className="inline-flex min-h-11 items-center text-text-secondary hover:text-text-heading transition-colors"
                                     >
                                         {link.label}
                                     </Link>
@@ -139,14 +139,14 @@ export default function Footer() {
                     {/* External links + service area */}
                     <div>
                         <h2 className="font-sans text-base font-semibold text-text-heading mb-3">Find Us</h2>
-                        <ul className="space-y-2 mb-6">
+                        <ul className="mb-4">
                             {externalLinks.map((link) => (
                                 <li key={link.href}>
                                     <a
                                         href={link.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sm text-text-secondary hover:text-text-heading transition-colors"
+                                        className="inline-flex min-h-11 items-center text-text-secondary hover:text-text-heading transition-colors"
                                         onClick={() =>
                                             capture("external_review_platform_clicked", {
                                                 platform: link.label,
@@ -160,7 +160,7 @@ export default function Footer() {
                                 </li>
                             ))}
                         </ul>
-                        <p className="text-sm text-text-secondary">
+                        <p className="text-text-secondary">
                             Serving the Greater Sacramento, Placer County, El
                             Dorado County, Bay Area, and the Sierra foothills.
                         </p>
@@ -179,7 +179,7 @@ export default function Footer() {
                             >
                                 Google Business Profile
                             </h2>
-                            <p className="text-sm text-text-secondary mb-4">
+                            <p className="text-text-secondary mb-4">
                                 Find our Auburn location on Google Maps for
                                 directions and business information.
                             </p>
@@ -187,7 +187,7 @@ export default function Footer() {
                                 href={auburnGoogleBusinessProfile}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex min-h-11 w-fit items-center text-sm font-semibold text-sage-300 hover:text-sage-400 transition-colors"
+                                className="inline-flex min-h-11 w-fit items-center font-semibold text-sage-300 hover:text-sage-400 transition-colors"
                                 onClick={() =>
                                     capture("google_business_profile_clicked", {
                                         location: "Auburn",
@@ -212,18 +212,18 @@ export default function Footer() {
                     </div>
                 </section>
 
-                <div className="mt-10 pt-6 border-t border-border-default text-center text-sm text-text-secondary">
-                    <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 mb-2">
+                <div className="mt-10 pt-6 border-t border-border-default text-center text-text-secondary">
+                    <div className="flex flex-wrap justify-center items-center gap-x-4 mb-2">
                         <Link
                             href="/privacy"
-                            className="hover:text-text-heading transition-colors"
+                            className="inline-flex min-h-11 items-center hover:text-text-heading transition-colors"
                         >
                             Privacy Policy
                         </Link>
                         <span aria-hidden="true">&middot;</span>
                         <Link
                             href="/terms"
-                            className="hover:text-text-heading transition-colors"
+                            className="inline-flex min-h-11 items-center hover:text-text-heading transition-colors"
                         >
                             Terms of Service
                         </Link>
