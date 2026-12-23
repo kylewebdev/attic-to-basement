@@ -105,7 +105,7 @@ const pages: Record<PageKey, PageConfig> = {
     reviews: {
         title: `Client Reviews and Testimonials | ${siteShortName}`,
         description:
-            "See what families across Northern California say about working with Attic To Basement Estate Liquidators. 4.5 stars across review platforms.",
+            "See what families across Northern California say about working with Attic To Basement Estate Liquidators, in reviews from past clients and buyers.",
         path: "/reviews",
         keywords: [
             "estate sale reviews Sacramento",

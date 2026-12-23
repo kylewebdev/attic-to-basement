@@ -6,13 +6,20 @@ import { useGSAP } from "@/lib/gsap";
 import { useScrollStory, getSectionPosition } from "./ScrollStory";
 import TestimonialCard from "@/components/ui/TestimonialCard";
 import Button from "@/components/ui/Button";
-import { homepageTestimonials as testimonials, stats } from "@/lib/data/testimonials";
+import GoogleReviews from "@/components/reviews/GoogleReviews";
+import type { ClientReview } from "@/lib/estate-sales-org-reviews";
+import { stats } from "@/lib/data/stats";
+
+interface SocialProofProps {
+  reviews: ClientReview[];
+  showGoogleReviews: boolean;
+}
 
 function formatStat(value: number, decimals = 0) {
   return decimals > 0 ? value.toFixed(decimals) : Math.round(value).toString();
 }
 
-export default function SocialProof() {
+export default function SocialProof({ reviews, showGoogleReviews }: SocialProofProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const { registerSection } = useScrollStory();
   const { start, duration } = getSectionPosition(5);
@@ -110,7 +117,7 @@ export default function SocialProof() {
       className="min-h-0 sm:min-h-[200vh] bg-bg-alt relative"
     >
       <div className="sm:sticky sm:top-0 sm:min-h-screen flex items-center py-20">
-      <div className="max-w-5xl mx-auto px-4">
+      <div className="w-full min-w-0 max-w-5xl mx-auto px-4">
         <h2
           data-social-headline
           data-animate
@@ -119,15 +126,21 @@ export default function SocialProof() {
           Do not take our word for it.
         </h2>
 
-        {/* Testimonial grid */}
+        {showGoogleReviews && (
+          <div data-social-card data-animate className="mb-6">
+            <GoogleReviews location="home_social_proof" compact />
+          </div>
+        )}
+
+        {/* EstateSales.org reviews */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-          {testimonials.map((t, i) => (
-            <div key={i} data-social-card data-animate>
+          {reviews.map((review) => (
+            <div key={review.name} data-social-card data-animate>
               <TestimonialCard
-                quote={t.quote}
-                name={t.name}
-                location={t.source}
-                rating={t.rating}
+                quote={review.quote}
+                name={review.name}
+                source="EstateSales.org"
+                clamp
               />
             </div>
           ))}

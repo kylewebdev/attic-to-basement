@@ -56,5 +56,16 @@ Evidence, acceptance criteria, and account handoff: [domain migration runbook](r
 - [x] Point cleanout searches at the new page: drop "cleanouts" from the Estate Liquidation title, description, and keywords.
 - [x] Add timing, hoarding, chemicals, and garage details from Killah (December 23, 2026).
 - [ ] Cortnee: review the cleanout copy.
-- [ ] After it is live, request indexing in Search Console.
+- [x] After it is live, request indexing in Search Console (requested December 23, 2026).
 - [ ] Later: city versions, only where there are real local cleanout jobs to describe.
+
+## Live reviews — December 2026
+
+- [x] Replace the 11 typed-in quotes, which could not be matched to any review site, with reviews read from their source.
+- [x] Google: `/api/google-reviews` fetches the rating and up to five reviews live from the Places API and shows them in the site's own cards. Google doesn't allow storing them, so they load when the panel nears the screen. The profile is set in `src/lib/google-reviews.ts`.
+- [x] EstateSales.org: reviews refresh daily from the company's profile, with a saved copy in `src/lib/data/estate-sales-org-reviews.json` if the page can't be read.
+- [x] Remove the review category filter, since live reviews have no categories.
+- [x] Killah: `GOOGLE_PLACES_API_KEY` added in Vercel for Preview and Production (December 23, 2026). The panel is hidden wherever the key is missing.
+- [x] Homepage panel shows only 4 and 5 star reviews and says so; `/reviews` shows all that Google returns.
+- [x] Yelp is link-only: its API is paid and returns three short excerpts.
+- [ ] Later: Google Business Profile API, which can return every review, once Killah has manager access.

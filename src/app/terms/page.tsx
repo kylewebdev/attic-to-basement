@@ -21,7 +21,7 @@ export default function TermsPage() {
                         data-reveal
                         className="text-sm text-text-muted mb-8"
                     >
-                        Last Updated: February 27, 2026
+                        Last Updated: December 23, 2026
                     </p>
 
                     <div
@@ -105,6 +105,17 @@ export default function TermsPage() {
                                 websites. Attic to Basement Estate Liquidators
                                 is not responsible for the content or practices
                                 of these websites. Use them at your own risk.
+                            </p>
+                            <p className="text-text-secondary leading-relaxed mt-3">
+                                Google reviews shown on this website come from
+                                Google Maps. By using them you agree to the{" "}
+                                <a
+                                    href="https://maps.google.com/help/terms_maps/"
+                                    className="text-sage-300 hover:text-sage-400 underline underline-offset-2 transition-colors"
+                                >
+                                    Google Maps Terms of Service
+                                </a>
+                                .
                             </p>
                         </div>
 
