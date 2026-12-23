@@ -16,6 +16,10 @@ const navLinks = [
 
 const externalLinks = [
     {
+        label: "Google",
+        href: "https://www.google.com/maps/place/Attic+To+Basement+Estate+Liquidators/data=!4m2!3m1!1s0x0:0xfb929a50e6a0072a?sa=X&ved=1t:2428&hl=en&ictx=111",
+    },
+    {
         label: "BBB",
         href: "https://www.bbb.org/us/ca/sacramento/profile/estate-liquidators/attic-to-basement-estate-liquidators-1156-90098497",
     },
@@ -61,9 +65,6 @@ const socialLinks = [
     },
 ];
 
-const auburnGoogleBusinessProfile =
-    "https://www.google.com/maps/place/Attic+To+Basement+Estate+Liquidators/data=!4m2!3m1!1s0x0:0xfb929a50e6a0072a?sa=X&ved=1t:2428&hl=en&ictx=111";
-
 export default function Footer() {
     return (
         <footer className="bg-bg-card text-text-body py-12 border-t border-border-default">
@@ -80,11 +81,11 @@ export default function Footer() {
                         />
                         <p className="text-text-secondary mt-1">
                             Professional estate sales, liquidation, and
-                            appraisal services across Sacramento and Northern
-                            California.
+                            appraisal services.
                         </p>
                         <p className="text-text-secondary mt-1">
-                            Sacramento, CA 95821
+                            Serving Greater Sacramento, Placer County, El Dorado
+                            County, the Bay Area, and the Sierra foothills.
                         </p>
                         <PhoneLink
                             className="inline-block mt-1 py-2.5 text-sage-300 hover:text-sage-400 font-semibold transition-colors"
@@ -136,10 +137,10 @@ export default function Footer() {
                         </ul>
                     </nav>
 
-                    {/* External links + service area */}
+                    {/* External links */}
                     <div>
                         <h2 className="font-sans text-base font-semibold text-text-heading mb-3">Find Us</h2>
-                        <ul className="mb-4">
+                        <ul>
                             {externalLinks.map((link) => (
                                 <li key={link.href}>
                                     <a
@@ -160,57 +161,8 @@ export default function Footer() {
                                 </li>
                             ))}
                         </ul>
-                        <p className="text-text-secondary">
-                            Serving the Greater Sacramento, Placer County, El
-                            Dorado County, Bay Area, and the Sierra foothills.
-                        </p>
                     </div>
                 </div>
-
-                <section
-                    className="mt-10 pt-8 border-t border-border-default"
-                    aria-labelledby="google-business-profiles-heading"
-                >
-                    <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] gap-6 items-stretch">
-                        <div className="flex flex-col justify-center">
-                            <h2
-                                id="google-business-profiles-heading"
-                                className="font-sans text-base font-semibold text-text-heading mb-3"
-                            >
-                                Google Business Profile
-                            </h2>
-                            <p className="text-text-secondary mb-4">
-                                Find our Auburn location on Google Maps for
-                                directions and business information.
-                            </p>
-                            <a
-                                href={auburnGoogleBusinessProfile}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex min-h-11 w-fit items-center font-semibold text-sage-300 hover:text-sage-400 transition-colors"
-                                onClick={() =>
-                                    capture("google_business_profile_clicked", {
-                                        location: "Auburn",
-                                        placement: "footer",
-                                    })
-                                }
-                            >
-                                View Auburn on Google Maps
-                                <span aria-hidden="true" className="ml-1">
-                                    ↗
-                                </span>
-                            </a>
-                        </div>
-                        <iframe
-                            title="Attic to Basement Estate Liquidators Auburn location on Google Maps"
-                            src="https://www.google.com/maps?q=Attic%20To%20Basement%20Estate%20Liquidators%20Auburn%20CA&output=embed"
-                            className="h-56 w-full rounded-xl border border-border-default"
-                            loading="lazy"
-                            allowFullScreen
-                            referrerPolicy="no-referrer-when-downgrade"
-                        />
-                    </div>
-                </section>
 
                 <div className="mt-10 pt-6 border-t border-border-default text-center text-text-secondary">
                     <div className="flex flex-wrap justify-center items-center gap-x-4 mb-2">
