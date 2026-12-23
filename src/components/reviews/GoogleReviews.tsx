@@ -25,7 +25,7 @@ function loadReviews(): Promise<GoogleReviewsData> {
 interface GoogleReviewsProps {
     /** Where the panel is shown, for analytics. */
     location: string;
-    /** Compact: one row of three equal-height cards with shortened text. */
+    /** Compact: one row of up to three equal-height cards, rated 4 or 5 stars, with shortened text. */
     compact?: boolean;
 }
 
@@ -67,7 +67,9 @@ export default function GoogleReviews({ location, compact = false }: GoogleRevie
             url: profileUrl,
         });
 
-    const reviews = compact ? data?.reviews.slice(0, 3) : data?.reviews;
+    const reviews = compact
+        ? data?.reviews.filter(({ rating }) => rating >= 4).slice(0, 3)
+        : data?.reviews;
 
     return (
         <div
@@ -128,8 +130,11 @@ export default function GoogleReviews({ location, compact = false }: GoogleRevie
             )}
 
             <p className="mt-4 text-xs text-text-muted">
-                {compact ? "The first three reviews" : "Reviews"} in Google&rsquo;s order of relevance, not
-                filtered by rating. Google doesn&rsquo;t verify reviews, but removes fake content when it finds it.
+                {/* Google requires a clear notice of how reviews are ordered and filtered */}
+                {compact
+                    ? "Showing only 4 and 5 star reviews, in Google’s order of relevance. The rating above counts every review."
+                    : "Reviews in Google’s order of relevance, not filtered by rating."}{" "}
+                Google doesn&rsquo;t verify reviews, but removes fake content when it finds it.
             </p>
         </div>
     );

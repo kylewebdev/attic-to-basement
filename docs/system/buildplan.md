@@ -65,6 +65,7 @@ Evidence, acceptance criteria, and account handoff: [domain migration runbook](r
 - [x] Google: `/api/google-reviews` fetches the rating and up to five reviews live from the Places API and shows them in the site's own cards. Google doesn't allow storing them, so they load when the panel nears the screen. The profile is set in `src/lib/google-reviews.ts`.
 - [x] EstateSales.org: reviews refresh daily from the company's profile, with a saved copy in `src/lib/data/estate-sales-org-reviews.json` if the page can't be read.
 - [x] Remove the review category filter, since live reviews have no categories.
-- [ ] Killah: add `GOOGLE_PLACES_API_KEY` in Vercel (Preview and Production) and redeploy. The Google panel stays hidden until then.
+- [x] Killah: `GOOGLE_PLACES_API_KEY` added in Vercel for Preview and Production (December 23, 2026). The panel is hidden wherever the key is missing.
+- [x] Homepage panel shows only 4 and 5 star reviews and says so; `/reviews` shows all that Google returns.
 - [x] Yelp is link-only: its API is paid and returns three short excerpts.
 - [ ] Later: Google Business Profile API, which can return every review, once Killah has manager access.

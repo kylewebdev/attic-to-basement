@@ -32,7 +32,7 @@ interface PlaceResponse {
 /**
  * Live Google reviews for the business. Needs GOOGLE_PLACES_API_KEY. Google
  * returns at most five reviews, in its own relevance order; they are passed
- * through without filtering by rating.
+ * through unfiltered; the homepage panel then picks the 4 and 5 star ones.
  */
 export async function GET() {
     const apiKey = process.env.GOOGLE_PLACES_API_KEY?.trim();
