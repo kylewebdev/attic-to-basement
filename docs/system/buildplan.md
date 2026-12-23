@@ -36,3 +36,9 @@ Evidence, acceptance criteria, and account handoff: [domain migration runbook](r
 - [x] GA4: `phone_number_clicked` is a key event; event data retention raised to 14 months.
 - [ ] GA4: remove the `generate_lead` rule (fires on every `/contact` page view) once confirmed that Google Ads does not import it.
 - [ ] GA4: add office and home IPs to the internal traffic rule, then activate the filter.
+
+## Security and privacy maintenance — December 22, 2026
+
+- [x] Update Next.js from 16.1.6 to 16.5.3 to pick up published security fixes.
+- [x] Remove the unused `@sentry/nextjs` dependency (nothing in the code imported it).
+- [x] Remove Basecamp from the privacy page; consultation leads go to Formspree only.

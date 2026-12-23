@@ -21,7 +21,7 @@ export default function PrivacyPage() {
                         data-reveal
                         className="text-sm text-text-muted mb-8"
                     >
-                        Last Updated: August 4, 2026
+                        Last Updated: December 22, 2026
                     </p>
 
                     <div
@@ -112,14 +112,6 @@ export default function PrivacyPage() {
                                     property information, and message content are
                                     transmitted to Formspree when you submit a
                                     form.
-                                </li>
-                                <li>
-                                    <strong className="text-text-body">
-                                        Basecamp
-                                    </strong>{" "}
-                                    — stores consultation details in our internal
-                                    lead workflow so our staff can respond and
-                                    coordinate services.
                                 </li>
                                 <li>
                                     <strong className="text-text-body">
