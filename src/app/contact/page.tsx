@@ -55,13 +55,15 @@ export default function ContactPage() {
                                     </p>
                                 </div>
 
-                                {/* Location */}
+                                {/* Service area */}
                                 <div>
                                     <p className="text-sm font-semibold text-text-body mb-1">
-                                        Location
+                                        Service area
                                     </p>
                                     <p className="text-text-secondary">
-                                        Sacramento, CA 95821
+                                        Greater Sacramento, Placer County, El
+                                        Dorado County, the Bay Area, and the
+                                        Sierra foothills
                                     </p>
                                 </div>
 

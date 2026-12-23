@@ -42,3 +42,10 @@ Evidence, acceptance criteria, and account handoff: [domain migration runbook](r
 - [x] Update Next.js from 16.1.6 to 16.5.3 to pick up published security fixes.
 - [x] Remove the unused `@sentry/nextjs` dependency (nothing in the code imported it).
 - [x] Remove Basecamp from the privacy page; consultation leads go to Formspree only.
+
+## Service areas instead of an address — December 2026
+
+- [x] Footer: remove the Auburn map and the Sacramento address; show service areas and one Google link.
+- [x] Contact page and business schema: service areas instead of Sacramento 95821.
+- [x] Privacy page: remove the Google Maps entry, since no map is embedded.
+- [ ] Killah and Cortnee: consolidate to one Google Business Profile with a hidden address, then confirm the footer and schema link to the profile that is kept.

@@ -27,11 +27,10 @@ export function getLocalBusinessSchema() {
         url: siteUrl,
         telephone: "+19165211077",
         priceRange: "$",
+        // State only: the business travels to clients, so the site lists service areas instead.
         address: {
             "@type": "PostalAddress",
-            addressLocality: "Sacramento",
             addressRegion: "CA",
-            postalCode: "95821",
             addressCountry: "US",
         },
         logo: `${siteUrl}/logo.webp`,
@@ -53,6 +52,7 @@ export function getLocalBusinessSchema() {
             { "@type": "AdministrativeArea", name: "Sacramento County" },
             { "@type": "AdministrativeArea", name: "Placer County" },
             { "@type": "AdministrativeArea", name: "El Dorado County" },
+            { "@type": "Place", name: "San Francisco Bay Area" },
         ],
         openingHoursSpecification: {
             "@type": "OpeningHoursSpecification",

@@ -124,15 +124,6 @@ export default function PrivacyPage() {
                                 </li>
                                 <li>
                                     <strong className="text-text-body">
-                                        Google Maps
-                                    </strong>{" "}
-                                    — displays our Google Business Profile and
-                                    location information. Google may receive
-                                    technical information when the embedded map
-                                    loads.
-                                </li>
-                                <li>
-                                    <strong className="text-text-body">
                                         Vercel
                                     </strong>{" "}
                                     — hosts our website and may collect standard
