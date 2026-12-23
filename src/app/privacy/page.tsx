@@ -21,7 +21,7 @@ export default function PrivacyPage() {
                         data-reveal
                         className="text-sm text-text-muted mb-8"
                     >
-                        Last Updated: December 22, 2026
+                        Last Updated: December 23, 2026
                     </p>
 
                     <div
@@ -121,6 +121,22 @@ export default function PrivacyPage() {
                                     advertising results, including page views,
                                     clicks, completed consultation forms, and
                                     interactions with our phone number.
+                                </li>
+                                <li>
+                                    <strong className="text-text-body">
+                                        Google Maps
+                                    </strong>{" "}
+                                    — supplies the Google reviews shown on our
+                                    website. Reviewer photos load directly from
+                                    Google, which may receive your IP address.
+                                    See the{" "}
+                                    <a
+                                        href="https://policies.google.com/privacy"
+                                        className="text-sage-300 hover:text-sage-400 underline underline-offset-2 transition-colors"
+                                    >
+                                        Google Privacy Policy
+                                    </a>
+                                    .
                                 </li>
                                 <li>
                                     <strong className="text-text-body">
