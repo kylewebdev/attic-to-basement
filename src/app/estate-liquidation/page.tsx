@@ -52,7 +52,7 @@ export default function EstateLiquidationPage() {
                 <div className="max-w-6xl mx-auto px-4">
                     <div data-reveal>
                         <SectionHeading
-                            title="Estate Sales and Cleanouts"
+                            title="Ways We Can Help"
                             subtitle="Every estate is different. We offer a range of services to match your timeline, goals, and comfort level."
                         />
                     </div>
@@ -80,6 +80,13 @@ export default function EstateLiquidationPage() {
                             className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
                         >
                             Learn about our appraisal services
+                        </Link>
+                        . Only need the home cleared?{" "}
+                        <Link
+                            href="/estate-cleanouts"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
+                        >
+                            See how our estate cleanouts work
                         </Link>
                         .
                     </p>

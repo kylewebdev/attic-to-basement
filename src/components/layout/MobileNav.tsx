@@ -16,6 +16,7 @@ const navLinks = [
 
 const serviceLinks = [
   { label: "Estate Liquidation", href: "/estate-liquidation" },
+  { label: "Estate Cleanouts", href: "/estate-cleanouts" },
   { label: "Appraisals", href: "/appraisals" },
 ];
 

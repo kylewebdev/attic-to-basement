@@ -334,6 +334,15 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                             </p>
                         )}
                         <p>
+                            Need a home in {city.city} cleared out?{" "}
+                            <Link
+                                href="/estate-cleanouts"
+                                className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
+                            >
+                                See our estate cleanouts
+                            </Link>
+                        </p>
+                        <p>
                             <Link
                                 href={service.parentPaths[0]}
                                 className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"

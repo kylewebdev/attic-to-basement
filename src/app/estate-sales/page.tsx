@@ -225,7 +225,15 @@ export default function EstateSalesPage() {
                         >
                             accurate appraisal
                         </Link>
-                        {" "}before your sale.
+                        {" "}before your sale. If you only need the home
+                        cleared, see our{" "}
+                        <Link
+                            href="/estate-cleanouts"
+                            className="text-sage-300 underline underline-offset-2 hover:text-sage-400 transition-colors"
+                        >
+                            estate cleanouts
+                        </Link>
+                        .
                     </p>
                 </div>
             </section>

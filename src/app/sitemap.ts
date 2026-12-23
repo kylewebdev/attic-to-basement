@@ -31,6 +31,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.8,
         },
         {
+            url: `${baseUrl}/estate-cleanouts`,
+            changeFrequency: "monthly",
+            priority: 0.8,
+        },
+        {
             url: `${baseUrl}/appraisals`,
             changeFrequency: "monthly",
             priority: 0.8,

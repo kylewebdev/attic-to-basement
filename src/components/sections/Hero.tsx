@@ -1,6 +1,6 @@
 import Button from "@/components/ui/Button";
 
-type ColorScheme = "estate-sales" | "estate-liquidation" | "appraisals" | "our-promise" | "reviews" | "resources" | "contact";
+type ColorScheme = "estate-sales" | "estate-liquidation" | "estate-cleanouts" | "appraisals" | "our-promise" | "reviews" | "resources" | "contact";
 
 interface HeroProps {
   title: string;
@@ -27,6 +27,13 @@ const colorSchemes: Record<ColorScheme, {
     blobs: [
       { color: "var(--color-sage-100)", opacity: 0.25, size: 350, top: "-70px", left: "-80px", borderRadius: "50% 60% 40% 70% / 60% 40% 60% 50%" },
       { color: "var(--color-gold-400)", opacity: 0.1, size: 240, bottom: "-50px", right: "-40px", borderRadius: "60% 40% 50% 60% / 50% 60% 40% 70%" },
+    ],
+  },
+  "estate-cleanouts": {
+    gradient: "linear-gradient(145deg, var(--color-sage-50) 0%, var(--color-warm-white) 100%)",
+    blobs: [
+      { color: "var(--color-sage-200)", opacity: 0.25, size: 360, top: "-80px", right: "-70px", borderRadius: "55% 45% 60% 40% / 50% 60% 40% 50%" },
+      { color: "var(--color-warm-200)", opacity: 0.2, size: 280, bottom: "-60px", left: "-50px", borderRadius: "45% 55% 50% 60% / 60% 40% 55% 45%" },
     ],
   },
   appraisals: {

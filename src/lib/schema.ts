@@ -85,9 +85,19 @@ export function getLocalBusinessSchema() {
                     "@type": "Offer",
                     itemOffered: {
                         "@type": "Service",
-                        name: "Estate Liquidation & Cleanouts",
+                        name: "Estate Liquidation",
                         description:
-                            "Complete estate liquidation, buyouts, and cleanout services for homes and properties.",
+                            "Complete estate liquidation and buyout services for homes and properties.",
+                    },
+                },
+                {
+                    "@type": "Offer",
+                    itemOffered: {
+                        "@type": "Service",
+                        name: "Estate Cleanouts",
+                        description:
+                            "Estate and house cleanouts with donation coordination and hauling.",
+                        url: `${siteUrl}/estate-cleanouts`,
                     },
                 },
                 {
