@@ -12,6 +12,7 @@ type PageKey =
     | "home"
     | "estateSales"
     | "estateLiquidation"
+    | "estateCleanouts"
     | "appraisals"
     | "ourPromise"
     | "reviews"
@@ -55,16 +56,26 @@ const pages: Record<PageKey, PageConfig> = {
         ],
     },
     estateLiquidation: {
-        title: `Estate Liquidation & Cleanouts in Sacramento | ${siteShortName}`,
+        title: `Estate Liquidation Services in Sacramento | ${siteShortName}`,
         description:
-            "Complete estate liquidation and cleanouts for Northern California families. Fully insured, bonded, and experienced.",
+            "Complete estate liquidation for Northern California families, from full-service estate sales to donations. Fully insured, bonded, and experienced.",
         path: "/estate-liquidation",
         keywords: [
             "estate liquidation Sacramento",
-            "estate cleanout services",
             "estate buyout Northern California",
-            "house cleanout Sacramento",
             "full-service estate liquidation",
+        ],
+    },
+    estateCleanouts: {
+        title: `Estate Cleanouts in Sacramento & Auburn | ${siteShortName}`,
+        description: `Estate and house cleanouts in Sacramento, Auburn, Roseville, and nearby. We clear, donate, and haul. Free consultation: ${sitePhone}.`,
+        path: "/estate-cleanouts",
+        keywords: [
+            "estate cleanout Sacramento",
+            "estate cleanout Auburn CA",
+            "house cleanout Sacramento",
+            "estate cleanout Roseville",
+            "estate cleanout services",
         ],
     },
     appraisals: {

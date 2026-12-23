@@ -49,3 +49,11 @@ Evidence, acceptance criteria, and account handoff: [domain migration runbook](r
 - [x] Contact page and business schema: service areas instead of Sacramento 95821.
 - [x] Privacy page: remove the Google Maps entry, since no map is embedded.
 - [ ] Killah and Cortnee: consolidate to one Google Business Profile with a hidden address, then confirm the footer and schema link to the profile that is kept.
+
+## Cleanouts page — December 2026
+
+- [x] Add `/estate-cleanouts` (copy in `src/lib/data/cleanouts.ts`), linked from the menus, footer, sitemap, city pages, Estate Sales, and Estate Liquidation.
+- [x] Point cleanout searches at the new page: drop "cleanouts" from the Estate Liquidation title, description, and keywords.
+- [ ] Cortnee: review the cleanout copy.
+- [ ] After it is live, request indexing in Search Console.
+- [ ] Later: city versions, only where there are real local cleanout jobs to describe.

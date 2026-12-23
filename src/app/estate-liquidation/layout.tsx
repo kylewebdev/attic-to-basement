@@ -16,7 +16,7 @@ export default function EstateLiquidationLayout({
                 data={getServiceSchema({
                     name: "Estate Liquidation Services",
                     description:
-                        "Estate sales, buyouts, and cleanouts for Northern California families. Fully insured, bonded, and experienced.",
+                        "Estate sales and buyouts for Northern California families. Fully insured, bonded, and experienced.",
                     path: "/estate-liquidation",
                 })}
             />

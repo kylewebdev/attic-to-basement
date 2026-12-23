@@ -8,6 +8,7 @@ import PhoneLink from "@/components/ui/PhoneLink";
 const navLinks = [
     { label: "Estate Sales", href: "/estate-sales" },
     { label: "Estate Liquidation", href: "/estate-liquidation" },
+    { label: "Estate Cleanouts", href: "/estate-cleanouts" },
     { label: "Appraisals", href: "/appraisals" },
     { label: "Our Promise", href: "/our-promise" },
     { label: "Reviews", href: "/reviews" },
@@ -80,8 +81,8 @@ export default function Footer() {
                             className="h-24 w-auto mb-6 dark:invert"
                         />
                         <p className="text-text-secondary mt-1">
-                            Professional estate sales, liquidation, and
-                            appraisal services.
+                            Professional estate sales, cleanouts, liquidation,
+                            and appraisal services.
                         </p>
                         <p className="text-text-secondary mt-1">
                             Serving Greater Sacramento, Placer County, El Dorado
