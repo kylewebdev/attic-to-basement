@@ -49,7 +49,7 @@ const steps = [
     {
         title: "You Choose What Stays",
         description:
-            "Take what you want to keep and show us anything else that should not leave. We agree on the plan before work starts.",
+            "Take what you want to keep and show us anything else that should not leave. We agree on the plan and the price before work starts.",
     },
     {
         title: "We Clear and Donate",
@@ -193,6 +193,7 @@ export default function EstateCleanoutsPage() {
                                 estate sale
                             </Link>{" "}
                             can come first, with a cleanout for whatever is left.
+                            That is how most of our cleanouts happen.
                             If most of it has already been divided or given away,
                             a cleanout alone may be all you need.
                         </p>

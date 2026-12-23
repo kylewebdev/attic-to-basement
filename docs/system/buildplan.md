@@ -54,6 +54,7 @@ Evidence, acceptance criteria, and account handoff: [domain migration runbook](r
 
 - [x] Add `/estate-cleanouts` (copy in `src/lib/data/cleanouts.ts`), linked from the menus, footer, sitemap, city pages, Estate Sales, and Estate Liquidation.
 - [x] Point cleanout searches at the new page: drop "cleanouts" from the Estate Liquidation title, description, and keywords.
+- [x] Add timing, hoarding, chemicals, and garage details from Killah (December 23, 2026).
 - [ ] Cortnee: review the cleanout copy.
 - [ ] After it is live, request indexing in Search Console.
 - [ ] Later: city versions, only where there are real local cleanout jobs to describe.
