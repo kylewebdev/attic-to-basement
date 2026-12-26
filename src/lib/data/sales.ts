@@ -31,7 +31,7 @@ export function isSaleActive(sale: Sale): boolean {
 export const sales: Sale[] = [
     {
         id: "davis-december-2026",
-        title: "DAPPER IN DAVIS!",
+        title: "25% off SUNDAY!! DAPPER IN DAVIS!",
         dates: "December 26–28th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-26",
         endDate: "2026-12-28",
@@ -40,7 +40,7 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Davis/95616/5197506",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/davis/95616/dapper-in-davis-2479192",
+            "https://estatesales.org/estate-sales/ca/davis/95616/25-off-sunday-dapper-in-2479192",
     },
     {
         id: "newcastle-december-2026",
