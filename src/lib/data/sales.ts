@@ -31,7 +31,7 @@ export function isSaleActive(sale: Sale): boolean {
 export const sales: Sale[] = [
     {
         id: "davis-december-2026",
-        title: "25% off SUNDAY!! DAPPER IN DAVIS!",
+        title: "50% off MONDAY!! DAPPER IN DAVIS!",
         dates: "December 26–28th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-26",
         endDate: "2026-12-28",
@@ -40,11 +40,11 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Davis/95616/5197506",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/davis/95616/25-off-sunday-dapper-in-2479192",
+            "https://estatesales.org/estate-sales/ca/davis/95616/50-off-monday-dapper-in-2479192",
     },
     {
         id: "newcastle-december-2026",
-        title: "NOSTALGIA IN NEWCASTLE BY APPOINTMENT ONLY (see description for details)",
+        title: "25% OFF SUNDAY - NOSTALGIA IN NEWCASTLE BY APPOINTMENT ONLY (see description for details)",
         dates: "December 26–28th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-26",
         endDate: "2026-12-28",
@@ -53,6 +53,6 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Newcastle/95658/5197629",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/newcastle/95658/nostalgia-in-newcastle-by-appointment-2479211",
+            "https://estatesales.org/estate-sales/ca/newcastle/95658/25-off-sunday-nostalgia-in-2479211",
     },
 ];
