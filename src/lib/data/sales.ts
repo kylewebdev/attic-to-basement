@@ -44,7 +44,7 @@ export const sales: Sale[] = [
     },
     {
         id: "newcastle-december-2026",
-        title: "25% OFF SUNDAY - NOSTALGIA IN NEWCASTLE BY APPOINTMENT ONLY (see description for details)",
+        title: "50% OFF MONDAY - NOSTALGIA IN NEWCASTLE BY APPOINTMENT ONLY (see description for details)",
         dates: "December 26–28th, 2026 | 9 AM – 2 PM",
         startDate: "2026-12-26",
         endDate: "2026-12-28",
@@ -53,6 +53,6 @@ export const sales: Sale[] = [
         externalUrlNet:
             "https://www.estatesales.net/CA/Newcastle/95658/5197629",
         externalUrlOrg:
-            "https://estatesales.org/estate-sales/ca/newcastle/95658/25-off-sunday-nostalgia-in-2479211",
+            "https://estatesales.org/estate-sales/ca/newcastle/95658/50-off-monday-nostalgia-in-2479211",
     },
 ];
