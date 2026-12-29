@@ -28,4 +28,18 @@ export function isSaleActive(sale: Sale): boolean {
     return pacificTime.format(new Date()) < `${sale.endDate} 17:00`;
 }
 
-export const sales: Sale[] = [];
+export const sales: Sale[] = [
+    {
+        id: "elk-grove-january-2027",
+        title: "OUR FIRST ESTATE SALE OF 2027",
+        dates: "January 2–4th, 2027 | 9 AM – 2 PM",
+        startDate: "2027-01-02",
+        endDate: "2027-01-04",
+        area: "Elk Grove, CA",
+        categories: ["Antiques", "Collectibles", "Vintage"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Elk-Grove/95624/5200746",
+        externalUrlOrg:
+            "https://estatesales.org/estate-sales/ca/elk-grove/95624/our-first-estate-sale-of-2479621",
+    },
+];
