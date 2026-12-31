@@ -36,7 +36,7 @@ export const sales: Sale[] = [
         startDate: "2027-01-02",
         endDate: "2027-01-04",
         area: "Elk Grove, CA",
-        categories: ["Antiques", "Collectibles", "Vintage"],
+        categories: ["Mid-Century Furniture", "Fashion", "Collectibles", "Vintage", "Art"],
         externalUrlNet:
             "https://www.estatesales.net/CA/Elk-Grove/95624/5200746",
         externalUrlOrg:
