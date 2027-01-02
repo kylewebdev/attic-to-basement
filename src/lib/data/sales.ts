@@ -42,4 +42,17 @@ export const sales: Sale[] = [
         externalUrlOrg:
             "https://estatesales.org/estate-sales/ca/elk-grove/95624/our-first-estate-sale-of-2479621",
     },
+    {
+        id: "fair-oaks-january-2027",
+        title: "BUCKLES, BLADES & BOUNTY!!",
+        dates: "January 8–10th, 2027 | 9 AM – 2 PM",
+        startDate: "2027-01-08",
+        endDate: "2027-01-10",
+        area: "Fair Oaks, CA",
+        categories: ["Cars", "Antiques", "Collectibles"],
+        externalUrlNet:
+            "https://www.estatesales.net/CA/Fair-Oaks/95628/5202396",
+        externalUrlOrg:
+            "https://estatesales.org/estate-sales/ca/fair-oaks/95628/buckles-blades-bounty-2479815",
+    },
 ];
